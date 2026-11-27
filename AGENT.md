@@ -47,8 +47,8 @@ Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock,
 Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.g. `#lib/content.js`), `#pages/*` → `src/pages/*`.
 
 ## Editable content
-- `.env.example` — template of `PUBLIC_*` deploy variables (`PUBLIC_REPO_URL`, `PUBLIC_ANALOG_URL`, `PUBLIC_TEAMLEAD_EMAIL`, optional `PUBLIC_PROJECT_NAME`, `PUBLIC_TEAM_NAME`, `PUBLIC_SITE_URL`), exposed via `vite.config.ts` (`envPrefix: ["VITE_", "PUBLIC_"]`) and read in `src/lib/config.ts` with local fallbacks.
-- `src/lib/content.ts` — nav links, features, tech stack (+ modal texts), team (placeholder handles), architecture nodes. All Ukrainian placeholder copy.
+- `.env.example` — template of `PUBLIC_*` deploy variables (`PUBLIC_REPO_URL`, `PUBLIC_ANALOG_URL`, `PUBLIC_TEAMLEAD_EMAIL`, `PUBLIC_TEAM_MEMBERS` as comma-separated `github_handle:Role` pairs, optional `PUBLIC_PROJECT_NAME`, `PUBLIC_TEAM_NAME`, `PUBLIC_SITE_URL`), exposed via `vite.config.ts` (`envPrefix: ["VITE_", "PUBLIC_"]`) and read in `src/lib/config.ts` with local fallbacks.
+- `src/lib/content.ts` — nav links, features, tech stack (+ modal texts), architecture nodes. All Ukrainian placeholder copy.
 - `static/placeholders/*.svg` — diff images (paper plan vs digital map); replace with real screenshots.
 - Shared: `src/lib/components/GithubIcon.svelte`, `src/lib/components/CircuitAccent.svelte` (subtle logo-inspired corner circuit SVG used across light sections).
 
@@ -59,7 +59,7 @@ Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.
 
 ## Section heights
 Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections (ProblemSolution, Architecture): `min-h-svh`. Compact sections (HowItWorks, TechStack, Team): `min-h-[50svh]`. All use `flex flex-col justify-center` with a `w-full` container; `min-h` (not fixed) so content never clips on mobile.
-Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette); `initials` in content.ts are currently unused.
+Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette).
 
 ## Contact
 `ContactSection` (before Footer, no min-height): dark centered CTA banner (`rounded-2xl bg-[#09090B]`, white text). `CircuitDecorationBlock` (side left/right: circuit/graph SVG, white + `#2563EB` strokes, low opacity, mask-fade towards center, near-invisible on mobile) + `CtaContentBlock` (2-line title, subtitle, white pill `mailto:` button, mono e-mail with copy icon → "Скопійовано" for 2s). No form/backend. E-mail: `TEAMLEAD_EMAIL` in `config.ts`.

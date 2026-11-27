@@ -97,16 +97,6 @@ export const TECH_STACK: Tech[] = [
 	},
 ];
 
-export type Member = { handle: string; role: string; initials: string };
-
-/** TODO: replace handles with real GitHub usernames. */
-export const TEAM: Member[] = [
-	{ handle: "team-lead", role: "Team Lead", initials: "TL" },
-	{ handle: "backend-dev-1", role: "Backend Developer", initials: "BE" },
-	{ handle: "backend-dev-2", role: "Backend Developer", initials: "BE" },
-	{ handle: "frontend-dev", role: "Frontend Developer", initials: "FE" },
-];
-
 export type ArchNodeId =
 	| "frontend"
 	| "core-api"

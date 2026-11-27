@@ -18,3 +18,40 @@ export const ANALOG_URL =
 
 export const TEAMLEAD_EMAIL =
 	import.meta.env.PUBLIC_TEAMLEAD_EMAIL || "teamlead@bytemight.dev";
+
+export type Member = {
+	handle: string;
+	role: string;
+};
+
+const DEFAULT_TEAM: Member[] = [
+	{ handle: "team-lead", role: "Team Lead" },
+	{ handle: "backend-dev-1", role: "Backend Developer" },
+	{ handle: "backend-dev-2", role: "Backend Developer" },
+	{ handle: "frontend-dev", role: "Frontend Developer" },
+];
+
+function parseTeamMembers(raw?: string): Member[] {
+	if (!raw?.trim()) return DEFAULT_TEAM;
+
+	const parsed = raw
+		.split(",")
+		.map((entry) => entry.trim())
+		.filter(Boolean)
+		.map((entry) => {
+			const sep = entry.indexOf(":");
+			const rawHandle = sep === -1 ? entry : entry.slice(0, sep);
+			const rawRole = sep === -1 ? "" : entry.slice(sep + 1);
+			return {
+				handle: rawHandle.trim().replace(/^@+/, ""),
+				role: rawRole.trim() || "Contributor",
+			};
+		})
+		.filter((member) => member.handle.length > 0);
+
+	return parsed.length > 0 ? parsed : DEFAULT_TEAM;
+}
+
+export const TEAM: Member[] = parseTeamMembers(
+	import.meta.env.PUBLIC_TEAM_MEMBERS,
+);
