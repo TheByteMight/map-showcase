@@ -3,7 +3,7 @@
 	import HeroLogoBlock from './blocks/HeroLogoBlock.svelte';
 </script>
 
-<section id="top" class="hero">
+<section id="top" class="hero min-h-[calc(100svh-4rem)]">
 	<div
 		class="hero-content mx-auto w-full max-w-6xl flex-col gap-10 px-4 py-12 sm:py-20 lg:flex-row lg:justify-between lg:gap-16"
 	>

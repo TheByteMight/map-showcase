@@ -51,3 +51,7 @@ Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.
 - `src/lib/content.ts` — nav links, features, tech stack (+ modal texts), team (placeholder handles), architecture nodes. All Ukrainian placeholder copy.
 - `static/placeholders/*.svg` — diff images (paper plan vs digital map); replace with real screenshots.
 - Shared: `src/lib/components/GithubIcon.svelte`.
+
+## Section heights
+Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections (ProblemSolution, HowItWorks, Architecture): `min-h-svh`. Compact sections (TechStack, Team): `min-h-[50svh]`. All use `flex flex-col justify-center` with a `w-full` container; `min-h` (not fixed) so content never clips on mobile.
+Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette); `initials` in content.ts are currently unused.
