@@ -7,7 +7,7 @@
 
 <button
 	type="button"
-	class="group relative flex w-full cursor-pointer flex-col items-start gap-2.5 rounded-xl border p-4 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-primary hover:shadow-sm {node.external
+	class="group relative flex w-full cursor-pointer flex-col items-start gap-2.5 rounded-xl border p-4 text-left transition-all duration-200 ease-out hover:-translate-y-0.5 hover:border-primary hover:shadow-sm active:scale-[0.98] motion-reduce:transform-none motion-reduce:transition-none {node.external
 		? 'border-dashed border-zinc-400 bg-base-200/50'
 		: 'border-base-300 bg-base-100'}"
 	onclick={() => onselect(node)}

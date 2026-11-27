@@ -47,10 +47,15 @@ Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock,
 Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.g. `#lib/content.js`), `#pages/*` → `src/pages/*`.
 
 ## Editable content
-- `src/lib/config.ts` — `REPO_URL`, `ANALOG_URL` (both placeholders, TODO), project/team/license names.
+- `.env.example` — template of `PUBLIC_*` deploy variables (`PUBLIC_REPO_URL`, `PUBLIC_ANALOG_URL`, `PUBLIC_TEAMLEAD_EMAIL`, optional `PUBLIC_PROJECT_NAME`, `PUBLIC_TEAM_NAME`, `PUBLIC_SITE_URL`), exposed via `vite.config.ts` (`envPrefix: ["VITE_", "PUBLIC_"]`) and read in `src/lib/config.ts` with local fallbacks.
 - `src/lib/content.ts` — nav links, features, tech stack (+ modal texts), team (placeholder handles), architecture nodes. All Ukrainian placeholder copy.
 - `static/placeholders/*.svg` — diff images (paper plan vs digital map); replace with real screenshots.
-- Shared: `src/lib/components/GithubIcon.svelte`.
+- Shared: `src/lib/components/GithubIcon.svelte`, `src/lib/components/CircuitAccent.svelte` (subtle logo-inspired corner circuit SVG used across light sections).
+
+## Animations & Motion
+- Universal scroll-reveal: `src/lib/actions/reveal.ts` (`use:reveal={{ delay }}`) + `.reveal-on-scroll` in `layout.css` (`IntersectionObserver`, `threshold: 0.15`, `once: true`, `opacity-0 translate-y-4` → `opacity-100 translate-y-0`, `500ms ease-out`). Never applied to `HeaderSection` or `HeroSection`.
+- Applied with staggered delays to: `ProblemSolutionSection` (0/150ms), `HowItWorksSection` (cards 100/200/300ms + analog link 300ms), `TechStackSection` (list reveal + `hover:-translate-y-1 active:scale-[0.98]` micro-interaction + smooth modal), `TeamSection` (cards 75/150/225/300ms + subtle `hover:border-base-content/30`), `ArchitectureSection` (sequential node reveal + `animate-pulse` flow dots + smooth modal), `ContactSection` (CTA banner reveal).
+- Accessibility: respects `prefers-reduced-motion` both in CSS (`@media` + `motion-reduce:*`) and in `reveal.ts`.
 
 ## Section heights
 Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections (ProblemSolution, Architecture): `min-h-svh`. Compact sections (HowItWorks, TechStack, Team): `min-h-[50svh]`. All use `flex flex-col justify-center` with a `w-full` container; `min-h` (not fixed) so content never clips on mobile.

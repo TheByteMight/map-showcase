@@ -4,7 +4,7 @@
 	let { member }: { member: Member } = $props();
 </script>
 
-<article class="card rounded-2xl bg-base-200">
+<article class="card h-full rounded-2xl border border-transparent bg-base-200 transition-colors duration-200 hover:border-base-content/30 motion-reduce:transition-none">
 	<div class="card-body items-center gap-4 text-center">
 		<!-- Mocked round avatar: replace with a real photo when available. -->
 		<div class="avatar avatar-placeholder">

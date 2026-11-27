@@ -14,7 +14,7 @@
 </script>
 
 <dialog bind:this={dialog} class="modal modal-bottom sm:modal-middle" {onclose}>
-	<div class="modal-box rounded-xl border border-base-300">
+	<div class="modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none">
 		{#if node}
 			<div class="flex items-start gap-3.5">
 				<span

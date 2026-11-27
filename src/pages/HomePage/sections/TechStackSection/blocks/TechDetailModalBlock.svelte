@@ -13,7 +13,7 @@
 </script>
 
 <dialog bind:this={dialog} class="modal modal-bottom sm:modal-middle" {onclose}>
-	<div class="modal-box rounded-xl border border-base-300">
+	<div class="modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none">
 		{#if tech}
 			<span class="badge badge-outline rounded-md font-mono">{tech.role}</span>
 			<h3 class="mt-3 text-2xl">{tech.name}</h3>
