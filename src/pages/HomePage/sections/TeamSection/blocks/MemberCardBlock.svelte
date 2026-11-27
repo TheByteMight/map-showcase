@@ -4,7 +4,7 @@
 	let { member }: { member: Member } = $props();
 </script>
 
-<article class="card bg-base-200">
+<article class="card rounded-2xl bg-base-200">
 	<div class="card-body items-center gap-4 text-center">
 		<!-- Mocked round avatar: replace with a real photo when available. -->
 		<div class="avatar avatar-placeholder">
@@ -23,6 +23,6 @@
 		>
 			@{member.handle}
 		</a>
-		<span class="badge badge-primary badge-outline">{member.role}</span>
+		<span class="badge badge-primary badge-outline rounded-md">{member.role}</span>
 	</div>
 </article>

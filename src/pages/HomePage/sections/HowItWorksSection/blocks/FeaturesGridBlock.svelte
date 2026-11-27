@@ -4,7 +4,7 @@
 
 <ul class="grid gap-4 sm:grid-cols-3">
 	{#each FEATURES as feature, i (feature.title)}
-		<li class="card border border-base-300 bg-base-100">
+		<li class="card rounded-2xl border border-base-300 bg-base-100">
 			<div class="card-body gap-3">
 				<span class="font-display text-3xl font-extrabold text-primary">
 					{String(i + 1).padStart(2, '0')}

@@ -10,7 +10,7 @@
 		<li class="w-[calc(50%-0.375rem)] sm:w-[calc(25%-0.5625rem)]">
 			<button
 				type="button"
-				class="btn relative h-auto w-full flex-col gap-3 border-base-300 bg-base-100 px-3 py-5 font-mono font-medium hover:border-primary"
+				class="btn relative h-auto w-full flex-col gap-3 rounded-xl border-base-300 bg-base-100 px-3 py-5 font-mono font-medium hover:border-primary"
 				onclick={() => onselect(tech)}
 				aria-haspopup="dialog"
 				aria-label={`${tech.name}: детальніше`}
@@ -32,13 +32,13 @@
 					<img
 						src={tech.logo}
 						alt=""
-						class="size-10 rounded-field object-contain"
+						class="size-10 rounded-lg object-contain"
 						loading="lazy"
 						height="40"
 					/>
 				{:else}
 					<span
-						class="grid size-10 place-items-center rounded-field bg-neutral text-sm text-neutral-content"
+						class="grid size-10 place-items-center rounded-lg bg-neutral text-sm text-neutral-content"
 					>
 						{tech.short}
 					</span>

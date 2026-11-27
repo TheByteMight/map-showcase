@@ -15,7 +15,7 @@
 			<p class="text-sm text-base-content/60">Створено командою {TEAM_NAME}.</p>
 		</aside>
 		<nav class="sm:place-self-center sm:justify-self-end">
-			<a class="btn btn-outline btn-sm" href={REPO_URL} target="_blank" rel="noreferrer">
+			<a class="btn btn-outline btn-sm rounded-xl" href={REPO_URL} target="_blank" rel="noreferrer">
 				<GithubIcon class="size-4" />
 				GitHub
 			</a>
