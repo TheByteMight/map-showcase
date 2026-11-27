@@ -1,9 +1,9 @@
 <script lang="ts">
-	import AnalogReferenceBlock from './blocks/AnalogReferenceBlock.svelte';
+	import AnalogLinkBlock from './blocks/AnalogLinkBlock.svelte';
 	import FeaturesGridBlock from './blocks/FeaturesGridBlock.svelte';
 </script>
 
-<section id="how-it-works" class="flex min-h-svh flex-col justify-center scroll-mt-16 border-t border-base-300 py-16 sm:py-24">
+<section id="how-it-works" class="flex min-h-[50svh] flex-col justify-center scroll-mt-16 border-t border-base-300 py-16 sm:py-24">
 	<div class="mx-auto w-full flex max-w-6xl flex-col gap-10 px-4">
 		<div>
 			<h2 class="text-3xl sm:text-4xl">Як це працює</h2>
@@ -12,6 +12,6 @@
 			</p>
 		</div>
 		<FeaturesGridBlock />
-		<AnalogReferenceBlock />
+		<AnalogLinkBlock />
 	</div>
 </section>

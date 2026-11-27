@@ -43,7 +43,7 @@ src/pages/HomePage/HomePage.svelte      # composes sections; mounted in src/rout
 src/pages/HomePage/sections/<Name>Section/<Name>Section.svelte
 src/pages/HomePage/sections/<Name>Section/blocks/<Name>Block.svelte
 ```
-Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock, HeroLogoBlock), ProblemSolution (ProblemQuoteBlock, MapDiffBlock — daisyUI `diff`), HowItWorks (FeaturesGridBlock, AnalogReferenceBlock), TechStack (TechHorizontalListBlock (2/4-col centered card grid with ↗ hint), TechDetailModalBlock — `<dialog>` modal, state `selected` lives in the section), Team (MemberCardBlock; grid 1/2/4 cols), Architecture (CloudflareDiagramBlock — 3 cards + SVG connectors; nodes: Client & Routing Engine (Pages), Maps & Topology API (Workers), Campus Directory API (Workers + D1); backend = thin data-access layer, routing runs client-side; heading has Cloudflare icon (`assets/cloudflare.svg`), vertical on mobile / horizontal on lg), Footer.
+Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock, HeroLogoBlock), ProblemSolution (ProblemQuoteBlock, MapDiffBlock — daisyUI `diff`), HowItWorks (FeaturesGridBlock, AnalogLinkBlock (plain right-aligned link under the cards, no card)), TechStack (TechHorizontalListBlock (2/4-col centered card grid with ↗ hint), TechDetailModalBlock — `<dialog>` modal, state `selected` lives in the section), Team (MemberCardBlock; grid 1/2/4 cols), Architecture (CloudflareDiagramBlock — 3 cards + SVG connectors; nodes: Client & Routing Engine (Pages), Maps & Topology API (Workers), Campus Directory API (Workers + D1); backend = thin data-access layer, routing runs client-side; heading has Cloudflare icon (`assets/cloudflare.svg`), vertical on mobile / horizontal on lg), Footer.
 Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.g. `#lib/content.js`), `#pages/*` → `src/pages/*`.
 
 ## Editable content
@@ -53,8 +53,8 @@ Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.
 - Shared: `src/lib/components/GithubIcon.svelte`.
 
 ## Section heights
-Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections (ProblemSolution, HowItWorks, Architecture): `min-h-svh`. Compact sections (TechStack, Team): `min-h-[50svh]`. All use `flex flex-col justify-center` with a `w-full` container; `min-h` (not fixed) so content never clips on mobile.
+Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections (ProblemSolution, Architecture): `min-h-svh`. Compact sections (HowItWorks, TechStack, Team): `min-h-[50svh]`. All use `flex flex-col justify-center` with a `w-full` container; `min-h` (not fixed) so content never clips on mobile.
 Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette); `initials` in content.ts are currently unused.
 
 ## Contact
-`ContactSection` (before Footer, no min-height): a single horizontal banner card (`card bg-base-200 border`, like the analog card; stacks on mobile, row on md+) with `FeedbackInfoBlock` (mono badge, title, text, e-mail + copy button that switches to "Скопійовано!") and `MailActionBlock` (primary `mailto:` button). No form/backend. E-mail: `TEAMLEAD_EMAIL` in `config.ts`.
+`ContactSection` (before Footer, no min-height): dark centered CTA banner (`rounded-3xl bg-[#09090B]`, white text). `CircuitDecorationBlock` (side left/right: circuit/graph SVG, white + `#2563EB` strokes, low opacity, mask-fade towards center, near-invisible on mobile) + `CtaContentBlock` (2-line title, subtitle, white pill `mailto:` button, mono e-mail with copy icon → "Скопійовано" for 2s). No form/backend. E-mail: `TEAMLEAD_EMAIL` in `config.ts`.
