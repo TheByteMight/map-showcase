@@ -6,7 +6,8 @@
 	"license": "MIT",
 	"imports": {
 		"#lib": "./src/lib/index.js",
-		"#lib/*": "./src/lib/*"
+		"#lib/*": "./src/lib/*",
+		"#pages/*": "./src/pages/*"
 	},
 	"scripts": {
 		"dev": "vite dev",
