@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Tech } from '#lib/content';
+	import type { Tech } from '#lib/content.js';
 
 	let { items, onselect }: { items: Tech[]; onselect: (tech: Tech) => void } = $props();
 </script>

@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Tech } from '#lib/content';
+	import type { Tech } from '#lib/content.js';
 
 	let { tech, onclose }: { tech: Tech | null; onclose: () => void } = $props();
 

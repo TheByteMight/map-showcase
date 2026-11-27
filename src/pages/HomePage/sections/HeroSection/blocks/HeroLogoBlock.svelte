@@ -1,6 +1,6 @@
 <script lang="ts">
 	import logo from '#lib/assets/logo_BM.jpg';
-	import { TEAM_NAME } from '#lib/config';
+	import { TEAM_NAME } from '#lib/config.js';
 </script>
 
 <!-- Logo on a blueprint grid with corner "circuit" marks. -->

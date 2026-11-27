@@ -8,7 +8,11 @@ let { children }: LayoutProps = $props();
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<title>Campus Map</title>
+	<title>Campus Map — віртуальна навігаційна мапа | ByteMight</title>
+	<meta
+		name="description"
+		content="Open source віртуальна навігаційна мапа закладу освіти: пошук аудиторій і побудова маршрутів."
+	/>
 </svelte:head>
 
 {@render children()}

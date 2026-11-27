@@ -1,4 +1,5 @@
 <figure class="flex flex-col gap-3">
+	<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
 	<div class="diff aspect-16/10 rounded-box border border-base-300" tabindex="0" role="group" aria-label="Порівняння паперового плану та цифрової мапи">
 		<div class="diff-item-1" role="img" aria-label="Цифрова мапа">
 			<img src="/placeholders/map-digital.svg" alt="Оцифрована інтерактивна мапа з прокладеним маршрутом" />

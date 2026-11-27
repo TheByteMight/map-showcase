@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { FEATURES } from '#lib/content';
+	import { FEATURES } from '#lib/content.js';
 </script>
 
 <ul class="grid gap-4 sm:grid-cols-3">

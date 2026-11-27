@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { Member } from '#lib/content';
+	import type { Member } from '#lib/content.js';
 
 	let { member }: { member: Member } = $props();
 </script>

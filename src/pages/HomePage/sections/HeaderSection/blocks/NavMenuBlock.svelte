@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { NAV_LINKS } from '#lib/content';
+	import { NAV_LINKS } from '#lib/content.js';
 
 	let { variant }: { variant: 'desktop' | 'mobile' } = $props();
 </script>

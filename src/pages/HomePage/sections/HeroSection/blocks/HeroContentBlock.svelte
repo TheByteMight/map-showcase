@@ -1,6 +1,6 @@
 <script lang="ts">
 	import GithubIcon from '#lib/components/GithubIcon.svelte';
-	import { LICENSE_NAME, REPO_URL } from '#lib/config';
+	import { LICENSE_NAME, REPO_URL } from '#lib/config.js';
 </script>
 
 <div class="flex flex-col items-start gap-6">

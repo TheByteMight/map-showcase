@@ -1,7 +1,7 @@
 <script lang="ts">
 	import logo from '#lib/assets/logo_BM.jpg';
 	import GithubIcon from '#lib/components/GithubIcon.svelte';
-	import { PROJECT_NAME, REPO_URL, TEAM_NAME } from '#lib/config';
+	import { PROJECT_NAME, REPO_URL, TEAM_NAME } from '#lib/config.js';
 	import NavMenuBlock from './blocks/NavMenuBlock.svelte';
 </script>
 

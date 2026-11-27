@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { TECH_STACK, type Tech } from '#lib/content';
+	import { TECH_STACK, type Tech } from '#lib/content.js';
 	import TechDetailModalBlock from './blocks/TechDetailModalBlock.svelte';
 	import TechHorizontalListBlock from './blocks/TechHorizontalListBlock.svelte';
 

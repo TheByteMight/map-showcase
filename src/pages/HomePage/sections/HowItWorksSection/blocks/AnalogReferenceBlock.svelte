@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { ANALOG_URL } from '#lib/config';
+	import { ANALOG_URL } from '#lib/config.js';
 </script>
 
 <aside class="card bg-base-200">

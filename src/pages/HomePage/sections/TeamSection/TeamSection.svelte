@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { TEAM_NAME } from '#lib/config';
-	import { TEAM } from '#lib/content';
+	import { TEAM_NAME } from '#lib/config.js';
+	import { TEAM } from '#lib/content.js';
 	import MemberCardBlock from './blocks/MemberCardBlock.svelte';
 </script>
 
