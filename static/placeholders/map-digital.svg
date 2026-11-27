@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+	<title>Цифрова мапа з маршрутом</title>
+	<rect width="800" height="500" fill="#ffffff"/>
+	<g fill="#f4f4f5" stroke="#09090b" stroke-width="2">
+		<rect x="40" y="40" width="260" height="160"/><rect x="300" y="40" width="160" height="160"/><rect x="460" y="40" width="300" height="160"/>
+		<rect x="40" y="300" width="260" height="160"/><rect x="300" y="300" width="300" height="160"/><rect x="600" y="300" width="160" height="160"/>
+	</g>
+	<path d="M120 250H640" stroke="#2563eb" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 14" fill="none"/>
+	<path d="M120 250H520V120" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+	<circle cx="120" cy="250" r="12" fill="#09090b"/>
+	<circle cx="520" cy="120" r="14" fill="#2563eb"/><circle cx="520" cy="120" r="5" fill="#fff"/>
+	<g font-family="monospace" font-size="16" fill="#09090b">
+		<text x="150" y="130">101</text><text x="360" y="130">102</text><text x="600" y="130" font-weight="bold">103</text>
+		<text x="140" y="390">104</text><text x="430" y="390">105</text><text x="660" y="390">106</text>
+		<text x="96" y="285" fill="#2563eb">Ви тут</text>
+	</g>
+	<text x="400" y="486" text-anchor="middle" font-family="monospace" font-size="14" fill="#2563eb">Інтерактивна мапа · маршрут до 103</text>
+</svg>

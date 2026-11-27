@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img">
+	<title>Паперовий план поверху</title>
+	<rect width="800" height="500" fill="#fafaf9"/>
+	<g fill="none" stroke="#52525b" stroke-width="2">
+		<rect x="40" y="40" width="720" height="420"/>
+		<path d="M40 200H300M300 40V200M460 40V200M460 200H760M300 300V460M300 300H600M600 300V460M120 300H300"/>
+	</g>
+	<g fill="#52525b" font-family="monospace" font-size="16">
+		<text x="150" y="130">101</text><text x="360" y="130">102</text><text x="600" y="130">103</text>
+		<text x="140" y="390">104</text><text x="430" y="390">105</text><text x="660" y="390">106</text>
+		<text x="320" y="260">Коридор</text>
+	</g>
+	<text x="400" y="486" text-anchor="middle" font-family="monospace" font-size="14" fill="#a1a1aa">Паперовий план · 1 поверх</text>
+</svg>
