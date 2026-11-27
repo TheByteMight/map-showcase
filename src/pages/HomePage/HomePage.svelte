@@ -1,0 +1,21 @@
+<script lang="ts">
+	import ArchitectureSection from './sections/ArchitectureSection/ArchitectureSection.svelte';
+	import FooterSection from './sections/FooterSection/FooterSection.svelte';
+	import HeaderSection from './sections/HeaderSection/HeaderSection.svelte';
+	import HeroSection from './sections/HeroSection/HeroSection.svelte';
+	import HowItWorksSection from './sections/HowItWorksSection/HowItWorksSection.svelte';
+	import ProblemSolutionSection from './sections/ProblemSolutionSection/ProblemSolutionSection.svelte';
+	import TeamSection from './sections/TeamSection/TeamSection.svelte';
+	import TechStackSection from './sections/TechStackSection/TechStackSection.svelte';
+</script>
+
+<HeaderSection />
+<main>
+	<HeroSection />
+	<ProblemSolutionSection />
+	<HowItWorksSection />
+	<TechStackSection />
+	<TeamSection />
+	<ArchitectureSection />
+</main>
+<FooterSection />
