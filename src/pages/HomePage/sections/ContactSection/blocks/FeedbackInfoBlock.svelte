@@ -19,22 +19,14 @@
 <div class="flex flex-col items-start gap-3">
 	<span class="badge badge-outline font-mono">Direct Contact</span>
 	<h3 class="font-display text-xl font-bold">Маєте питання чи пропозиції щодо проєкту?</h3>
-	<p class="leading-relaxed text-base-content/70">
+	<p class="max-w-2xl leading-relaxed text-base-content/70">
 		Напишіть напряму тімліду команди {TEAM_NAME} для обговорення ідей, контриб'ютингу або
 		співпраці.
 	</p>
 	<div class="flex flex-wrap items-center gap-2">
-		<a class="link font-mono text-sm font-medium link-hover" href={`mailto:${TEAMLEAD_EMAIL}`}>
-			{TEAMLEAD_EMAIL}
-		</a>
-		<button type="button" class="btn btn-outline btn-xs" onclick={copyEmail}>
-			Копіювати
+		<span class="font-mono text-sm">{TEAMLEAD_EMAIL}</span>
+		<button type="button" class="btn btn-ghost btn-xs font-mono" onclick={copyEmail}>
+			<span aria-live="polite">{copied ? 'Скопійовано!' : 'Копіювати'}</span>
 		</button>
 	</div>
 </div>
-
-{#if copied}
-	<div class="toast toast-end toast-bottom z-50" role="status">
-		<div class="alert alert-success py-2 text-sm"><span>Скопійовано!</span></div>
-	</div>
-{/if}

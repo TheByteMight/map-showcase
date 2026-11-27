@@ -57,4 +57,4 @@ Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections
 Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette); `initials` in content.ts are currently unused.
 
 ## Contact
-`ContactSection` (before Footer, no min-height): one `card bg-base-200 border` with `FeedbackInfoBlock` (mono badge, copy-email button + toast) and `FeedbackFormBlock` (subject select + textarea → prefilled `mailto:` link, no backend). E-mail: `TEAMLEAD_EMAIL` in `config.ts`; subjects: `FEEDBACK_SUBJECTS` in `content.ts`.
+`ContactSection` (before Footer, no min-height): a single horizontal banner card (`card bg-base-200 border`, like the analog card; stacks on mobile, row on md+) with `FeedbackInfoBlock` (mono badge, title, text, e-mail + copy button that switches to "Скопійовано!") and `MailActionBlock` (primary `mailto:` button). No form/backend. E-mail: `TEAMLEAD_EMAIL` in `config.ts`.

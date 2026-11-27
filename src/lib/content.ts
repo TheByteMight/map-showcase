@@ -134,9 +134,3 @@ export const ARCH_NODES: ArchNode[] = [
 		tags: ["Workers", "D1 SQL", "REST API"],
 	},
 ];
-
-export const FEEDBACK_SUBJECTS: string[] = [
-	"Запитання щодо проєкту",
-	"Пропозиція співпраці / Pull Request",
-	"Повідомити про помилку",
-];
