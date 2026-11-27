@@ -116,21 +116,21 @@ export type ArchNode = {
 
 export const ARCH_NODES: ArchNode[] = [
 	{
-		title: "Frontend",
+		title: "Client & Routing Engine",
 		platform: "Cloudflare Pages",
-		text: "Клієнтська частина та рендер мапи: інтерактивні плани поверхів, пошук і відображення маршруту.",
-		tags: ["SvelteKit", "Leaflet", "Three.js"],
+		text: "Клієнтський рендер мапи, робота з графом переходів та миттєве прокладання найкоротших маршрутів безпосередньо у браузері.",
+		tags: ["SvelteKit", "Leaflet", "Three.js", "Pathfinding"],
 	},
 	{
-		title: "Routing & Graph Engine",
+		title: "Maps & Topology API",
 		platform: "Cloudflare Workers",
-		text: "Логіка пошуку та прокладання маршрутів: робота з графом переходів між аудиторіями, поверхами й корпусами.",
-		tags: ["Workers", "Routing", "Search"],
+		text: "Легка API-прослойка для вибірки геометрії поверхів, структури графа та координат об'єктів із бази даних.",
+		tags: ["Workers", "D1", "R2", "GeoJSON"],
 	},
 	{
-		title: "Spatial & Campus API",
-		platform: "Workers + D1 / R2",
-		text: "Керування даними корпусів, аудиторій та геометрією мап. Структуровані дані — в D1, файли мап — в R2.",
-		tags: ["Workers", "D1", "R2"],
+		title: "Campus Directory API",
+		platform: "Cloudflare Workers + D1",
+		text: "Сервіс швидких SELECT-запитів та фільтрації даних про аудиторії, корпуси, підрозділи й доступність кабінетів.",
+		tags: ["Workers", "D1 SQL", "REST API"],
 	},
 ];

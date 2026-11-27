@@ -43,7 +43,7 @@ src/pages/HomePage/HomePage.svelte      # composes sections; mounted in src/rout
 src/pages/HomePage/sections/<Name>Section/<Name>Section.svelte
 src/pages/HomePage/sections/<Name>Section/blocks/<Name>Block.svelte
 ```
-Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock, HeroLogoBlock), ProblemSolution (ProblemQuoteBlock, MapDiffBlock — daisyUI `diff`), HowItWorks (FeaturesGridBlock, AnalogReferenceBlock), TechStack (TechHorizontalListBlock (2/4-col centered card grid with ↗ hint), TechDetailModalBlock — `<dialog>` modal, state `selected` lives in the section), Team (MemberCardBlock; grid 1/2/4 cols), Architecture (CloudflareDiagramBlock — 3 cards + SVG connectors; nodes: Frontend, Routing & Graph Engine, Spatial & Campus API, vertical on mobile / horizontal on lg), Footer.
+Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock, HeroLogoBlock), ProblemSolution (ProblemQuoteBlock, MapDiffBlock — daisyUI `diff`), HowItWorks (FeaturesGridBlock, AnalogReferenceBlock), TechStack (TechHorizontalListBlock (2/4-col centered card grid with ↗ hint), TechDetailModalBlock — `<dialog>` modal, state `selected` lives in the section), Team (MemberCardBlock; grid 1/2/4 cols), Architecture (CloudflareDiagramBlock — 3 cards + SVG connectors; nodes: Client & Routing Engine (Pages), Maps & Topology API (Workers), Campus Directory API (Workers + D1); backend = thin data-access layer, routing runs client-side; heading has Cloudflare icon (`assets/cloudflare.svg`), vertical on mobile / horizontal on lg), Footer.
 Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.g. `#lib/content.js`), `#pages/*` → `src/pages/*`.
 
 ## Editable content
