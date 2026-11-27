@@ -12,7 +12,7 @@
 	</ul>
 {:else}
 	<div class="dropdown dropdown-end">
-		<button type="button" class="btn btn-ghost btn-square" aria-label="Відкрити меню">
+		<button type="button" class="btn btn-ghost btn-square rounded-xl" aria-label="Відкрити меню">
 			<svg
 				class="size-5"
 				viewBox="0 0 24 24"
@@ -26,7 +26,7 @@
 			</svg>
 		</button>
 		<ul
-			class="menu dropdown-content z-10 mt-3 w-56 rounded-box border border-base-300 bg-base-100 p-2 shadow-sm"
+			class="menu dropdown-content z-10 mt-3 w-56 rounded-xl border border-base-300 bg-base-100 p-2 shadow-sm"
 		>
 			{#each NAV_LINKS as link (link.id)}
 				<li><a href={`#${link.id}`}>{link.label}</a></li>

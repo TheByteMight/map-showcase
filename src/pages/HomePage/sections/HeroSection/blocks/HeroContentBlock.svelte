@@ -12,14 +12,14 @@
 		прокласти маршрут між поверхами та корпусами й дізнатися все про кабінет.
 	</p>
 	<div class="flex flex-wrap gap-2 font-mono">
-		<span class="badge badge-outline font-mono">Open Source</span>
-		<span class="badge badge-outline font-mono">{LICENSE_NAME}</span>
+		<span class="badge badge-outline rounded-md font-mono">Open Source</span>
+		<span class="badge badge-outline rounded-md font-mono">{LICENSE_NAME}</span>
 	</div>
 	<div class="flex flex-wrap gap-3">
-		<a class="btn btn-primary" href={REPO_URL} target="_blank" rel="noreferrer">
+		<a class="btn btn-primary rounded-xl" href={REPO_URL} target="_blank" rel="noreferrer">
 			<GithubIcon class="size-5" />
 			Перейти до коду
 		</a>
-		<a class="btn btn-outline" href="#how-it-works">Як це працює</a>
+		<a class="btn btn-outline rounded-xl" href="#how-it-works">Як це працює</a>
 	</div>
 </div>

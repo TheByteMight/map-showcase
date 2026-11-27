@@ -21,7 +21,7 @@
 			<NavMenuBlock variant="desktop" />
 		</div>
 		<div class="navbar-end gap-1">
-			<a class="btn btn-primary btn-sm sm:btn-md" href={REPO_URL} target="_blank" rel="noreferrer">
+			<a class="btn btn-primary btn-sm sm:btn-md rounded-xl" href={REPO_URL} target="_blank" rel="noreferrer">
 				<GithubIcon class="size-4" />
 				<span class="hidden sm:inline">GitHub</span>
 			</a>
