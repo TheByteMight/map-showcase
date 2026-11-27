@@ -16,6 +16,8 @@ Landing page ("візитівка") for the open-source Campus Map project (Byte
 
 ## Typography (strict)
 
+Favicon: `static/favicon.png` (the "M" mark cropped from `logo.webp`).
+
 Tech logos: `src/lib/assets/tech/*.webp` (converted via ffmpeg, 256px; `logo.webp` is the ByteMight logo). SvelteKit has no logo yet → monogram fallback.
 
 Fonts load from Google Fonts (Cyrillic subset) in `src/app.html`. Tokens are defined in `@theme` in `layout.css`:
