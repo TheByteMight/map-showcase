@@ -1,6 +1,7 @@
 import cloudflareD1 from "./assets/tech/cloudflare-d1.webp";
 import cloudflareWorkers from "./assets/tech/cloudflare-workers.webp";
 import leaflet from "./assets/tech/leaflet.webp";
+import svelte from "./assets/tech/sveltekit.webp";
 import tailwind from "./assets/tech/tailwindcss.webp";
 import threejs from "./assets/tech/threejs.webp";
 import typescript from "./assets/tech/typescript.webp";
@@ -48,6 +49,7 @@ export const TECH_STACK: Tech[] = [
 	{
 		name: "SvelteKit",
 		short: "SK",
+		logo: svelte,
 		role: "Frontend-фреймворк",
 		why: "Компілятор замість важкого рантайму дає мінімальний розмір бандла та швидкий старт навіть на слабких телефонах. Svelte 5 з рунами спрощує реактивність інтерактивної мапи.",
 	},
