@@ -122,13 +122,13 @@ export const ARCH_NODES: ArchNode[] = [
 		tags: ["SvelteKit", "Leaflet", "Three.js"],
 	},
 	{
-		title: "Backend Service #1",
+		title: "Routing & Graph Engine",
 		platform: "Cloudflare Workers",
 		text: "Логіка пошуку та прокладання маршрутів: робота з графом переходів між аудиторіями, поверхами й корпусами.",
 		tags: ["Workers", "Routing", "Search"],
 	},
 	{
-		title: "Backend Service #2",
+		title: "Spatial & Campus API",
 		platform: "Workers + D1 / R2",
 		text: "Керування даними корпусів, аудиторій та геометрією мап. Структуровані дані — в D1, файли мап — в R2.",
 		tags: ["Workers", "D1", "R2"],
