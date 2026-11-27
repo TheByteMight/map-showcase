@@ -8,8 +8,7 @@
 		Віртуальна навігаційна мапа закладу освіти
 	</h1>
 	<p class="max-w-xl text-lg leading-relaxed text-base-content/70">
-		Open source проєкт, який допомагає першокурсникам і гостям швидко знайти потрібну аудиторію,
-		прокласти маршрут між поверхами та корпусами й дізнатися все про кабінет.
+		Зручна навігація корпусами, пошук аудиторій та миттєве прокладання маршрутів закладом.
 	</p>
 	<div class="flex flex-wrap gap-2 font-mono">
 		<span class="badge badge-outline rounded-md font-mono">Open Source</span>
