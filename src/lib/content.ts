@@ -107,30 +107,58 @@ export const TEAM: Member[] = [
 	{ handle: "frontend-dev", role: "Frontend Developer", initials: "FE" },
 ];
 
+export type ArchNodeId =
+	| "frontend"
+	| "core-api"
+	| "ai-worker"
+	| "university-source";
+
 export type ArchNode = {
+	id: ArchNodeId;
 	title: string;
 	platform: string;
-	text: string;
+	modalPlatform: string;
+	description: string;
 	tags: string[];
+	external?: boolean;
 };
 
-export const ARCH_NODES: ArchNode[] = [
-	{
-		title: "Client & Routing Engine",
+export const ARCH_NODES: Record<ArchNodeId, ArchNode> = {
+	frontend: {
+		id: "frontend",
+		title: "Frontend & Routing Engine",
 		platform: "Cloudflare Pages",
-		text: "Клієнтський рендер мапи, робота з графом переходів та миттєве прокладання найкоротших маршрутів безпосередньо у браузері.",
-		tags: ["SvelteKit", "Leaflet", "Three.js", "Pathfinding"],
+		modalPlatform: "Cloudflare Pages",
+		description:
+			"Клієнтський рендер векторних планів поверхів, побудова навігаційного графа та локальний розрахунок найкоротших маршрутів безпосередньо у браузері користувача. Взаємодіє з Core API для отримання геометрії та з AI Worker для голосових/текстових підказок.",
+		tags: ["SvelteKit", "Leaflet", "Three.js", "Client Pathfinding"],
 	},
-	{
-		title: "Maps & Topology API",
+	"core-api": {
+		id: "core-api",
+		title: "Core Data & Sync API",
 		platform: "Cloudflare Workers",
-		text: "Легка API-прослойка для вибірки геометрії поверхів, структури графа та координат об'єктів із бази даних.",
-		tags: ["Workers", "D1", "R2", "GeoJSON"],
+		modalPlatform: "Cloudflare Workers",
+		description:
+			"Основний бекенд-воркер, що виступає прослойкою доступу до даних: виконує швидкі вибірки (SELECT) геометрії мап, графів та інформації про аудиторії з бази Cloudflare D1 і сховища R2, а також відповідає за періодичну синхронізацію даних із зовнішнім джерелом закладу освіти.",
+		tags: ["Cloudflare Workers", "D1 SQL", "R2 Storage", "Data Sync"],
 	},
-	{
-		title: "Campus Directory API",
-		platform: "Cloudflare Workers + D1",
-		text: "Сервіс швидких SELECT-запитів та фільтрації даних про аудиторії, корпуси, підрозділи й доступність кабінетів.",
-		tags: ["Workers", "D1 SQL", "REST API"],
+	"ai-worker": {
+		id: "ai-worker",
+		title: "AI Assistant Worker",
+		platform: "Cloudflare Workers AI",
+		modalPlatform: "Cloudflare Workers",
+		description:
+			'Окремий легкий мікроворкер для інтеграції з AI-моделями. Обробляє природномовні запити користувачів у чаті (наприклад: "Де зараз проходить пара з алгоритмізації?" або "Як пройти до деканату?") та допомагає швидко знаходити потрібні локації.',
+		tags: ["Workers AI", "LLM Integration", "Chat API"],
 	},
-];
+	"university-source": {
+		id: "university-source",
+		title: "University Data Source",
+		platform: "External / Custom Adapter",
+		modalPlatform: "External Adapter • Open Source Hook",
+		description:
+			"Абстрактне зовнішнє джерело реальних даних навчального закладу (розклад, реєстр аудиторій, викладачі). У базовій open source версії дані замокані для швидкого старту, а при впровадженні у конкретному ВНЗ цей адаптер-синхронізатор легко підлаштовується під внутрішній API або базу даних закладу.",
+		tags: ["Mocked Data", "Custom Webhook", "Open Source Adapter"],
+		external: true,
+	},
+};
