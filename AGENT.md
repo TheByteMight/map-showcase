@@ -29,3 +29,21 @@ Base layer already applies `font-sans` to body and `font-display font-bold` (+ `
 ## Current page (`src/routes/+page.svelte`)
 
 Centered daisyUI hero on `bg-base-200`: mono badges row, H1 "Campus Map" (ExtraBold), description, `mockup-code` with install/dev commands, GitHub button.
+
+## Visual style
+Technical minimalism, derived from the monochrome ByteMight logo (`src/lib/assets/logo_BM.jpg`, cropped via `object-cover` in a fixed aspect box; `mix-blend-multiply` on grid backgrounds). Custom daisyUI theme `bytemight` in `layout.css`: base-100 `#FFFFFF`, base-200 `#F4F4F5`, base-300 `#E4E4E7` (thin borders), text `#09090B`, single accent `primary #2563EB` for interactive elements only. Small radii, no shadows/depth. `bg-grid` utility = blueprint grid backdrop (hero logo, architecture). Mobile-first; sections use `max-w-6xl px-4`, `py-16 sm:py-24`, `scroll-mt-16` for the sticky header.
+
+## Structure (Page → Sections → Blocks)
+```
+src/pages/HomePage/HomePage.svelte      # composes sections; mounted in src/routes/+page.svelte
+src/pages/HomePage/sections/<Name>Section/<Name>Section.svelte
+src/pages/HomePage/sections/<Name>Section/blocks/<Name>Block.svelte
+```
+Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock, HeroLogoBlock), ProblemSolution (ProblemQuoteBlock, MapDiffBlock — daisyUI `diff`), HowItWorks (FeaturesGridBlock, AnalogReferenceBlock), TechStack (TechHorizontalListBlock, TechDetailModalBlock — `<dialog>` modal, state `selected` lives in the section), Team (MemberCardBlock; grid 1/2/4 cols), Architecture (CloudflareDiagramBlock — 3 cards + SVG connectors, vertical on mobile / horizontal on lg), Footer.
+Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.g. `#lib/content.js`), `#pages/*` → `src/pages/*`.
+
+## Editable content
+- `src/lib/config.ts` — `REPO_URL`, `ANALOG_URL` (both placeholders, TODO), project/team/license names.
+- `src/lib/content.ts` — nav links, features, tech stack (+ modal texts), team (placeholder handles), architecture nodes. All Ukrainian placeholder copy.
+- `static/placeholders/*.svg` — diff images (paper plan vs digital map); replace with real screenshots.
+- Shared: `src/lib/components/GithubIcon.svelte`.

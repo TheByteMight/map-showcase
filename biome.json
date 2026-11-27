@@ -7,7 +7,14 @@
 	},
 	"files": {
 		"ignoreUnknown": false,
-		"includes": ["**", "!**/dist", "!.svelte-kit", "!build", "!**/*.svelte"]
+		"includes": [
+			"**",
+			"!**/dist",
+			"!.svelte-kit",
+			"!build",
+			"!**/*.svelte",
+			"!**/*.md"
+		]
 	},
 	"formatter": {
 		"enabled": true,
