@@ -4,11 +4,15 @@
 	let { member }: { member: Member } = $props();
 </script>
 
-<article class="card border border-base-300 bg-base-100">
+<article class="card bg-base-200">
 	<div class="card-body items-center gap-4 text-center">
+		<!-- Mocked round avatar: replace with a real photo when available. -->
 		<div class="avatar avatar-placeholder">
-			<div class="w-20 rounded-box bg-neutral font-display text-2xl font-extrabold text-neutral-content">
-				{member.initials}
+			<div class="w-20 rounded-full bg-neutral text-neutral-content">
+				<svg class="size-10" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+					<circle cx="12" cy="8" r="4" />
+					<path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8H4Z" />
+				</svg>
 			</div>
 		</div>
 		<a
