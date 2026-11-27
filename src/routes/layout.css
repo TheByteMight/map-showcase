@@ -78,3 +78,25 @@
 		linear-gradient(to bottom, var(--color-base-300) 1px, transparent 1px);
 	background-size: 28px 28px;
 }
+
+/* Scroll-reveal states managed by src/lib/actions/reveal.ts */
+.reveal-on-scroll {
+	opacity: 0;
+	transform: translateY(1rem);
+	transition-property: opacity, transform;
+	transition-duration: 500ms;
+	transition-timing-function: cubic-bezier(0, 0, 0.2, 1);
+}
+
+.reveal-on-scroll[data-revealed="true"] {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.reveal-on-scroll {
+		opacity: 1;
+		transform: none;
+		transition: none;
+	}
+}
