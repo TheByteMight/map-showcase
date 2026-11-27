@@ -1,3 +1,10 @@
+import cloudflareD1 from "./assets/tech/cloudflare-d1.webp";
+import cloudflareWorkers from "./assets/tech/cloudflare-workers.webp";
+import leaflet from "./assets/tech/leaflet.webp";
+import tailwind from "./assets/tech/tailwindcss.webp";
+import threejs from "./assets/tech/threejs.webp";
+import typescript from "./assets/tech/typescript.webp";
+
 /**
  * Placeholder copy (Ukrainian). Safe to replace with final texts.
  */
@@ -31,6 +38,8 @@ export const FEATURES: Feature[] = [
 export type Tech = {
 	name: string;
 	short: string;
+	/** Logo image; falls back to the `short` monogram when absent. */
+	logo?: string;
 	role: string;
 	why: string;
 };
@@ -45,32 +54,44 @@ export const TECH_STACK: Tech[] = [
 	{
 		name: "TypeScript",
 		short: "TS",
+		logo: typescript,
 		role: "Типізація",
 		why: "Спільні типи між клієнтом і воркерами дають наскрізну безпеку: від таблиць БД до UI-компонентів. Менше помилок на етапі інтеграції.",
 	},
 	{
 		name: "Tailwind CSS",
 		short: "TW",
+		logo: tailwind,
 		role: "Стилізація",
 		why: "Утилітарний підхід разом з daisyUI дозволяє швидко збирати узгоджений інтерфейс без окремого дизайн-системного шару.",
 	},
 	{
 		name: "Cloudflare Workers",
 		short: "CW",
+		logo: cloudflareWorkers,
 		role: "Серверна логіка",
 		why: "Код виконується на краю мережі поруч із користувачем: низька затримка, відсутність серверів для підтримки та вигідна вартість для open source проєкту.",
 	},
 	{
 		name: "Cloudflare D1",
 		short: "D1",
+		logo: cloudflareD1,
 		role: "База даних",
 		why: "Реляційна SQLite-база на краю мережі підходить для структурованих даних корпусів, аудиторій і розкладу та тісно інтегрована з Workers.",
 	},
 	{
-		name: "Leaflet & Three.js",
+		name: "Leaflet",
+		short: "LF",
+		logo: leaflet,
+		role: "Зовнішня мапа",
+		why: "Легка бібліотека інтерактивних мап для відображення території кампусу та розташування корпусів.",
+	},
+	{
+		name: "Three.js",
 		short: "3D",
-		role: "Мапи та візуалізація",
-		why: "Leaflet відповідає за зовнішню мапу кампусу, а Three.js — за об'ємні внутрішні плани поверхів із маршрутом.",
+		logo: threejs,
+		role: "3D-візуалізація",
+		why: "Об'ємні внутрішні плани поверхів із прокладеним маршрутом допомагають зорієнтуватися краще за пласку схему.",
 	},
 ];
 

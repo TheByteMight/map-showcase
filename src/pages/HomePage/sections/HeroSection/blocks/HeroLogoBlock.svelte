@@ -1,5 +1,5 @@
 <script lang="ts">
-	import logo from '#lib/assets/logo_BM.jpg';
+	import logo from '#lib/assets/logo.webp';
 	import { TEAM_NAME } from '#lib/config.js';
 </script>
 

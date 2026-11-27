@@ -5,7 +5,7 @@
 </script>
 
 <!-- Mobile: horizontal scroll with snap. sm+: wrapping flex. -->
-<ul class="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
+<ul class="-mx-4 flex snap-x gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:flex-wrap sm:justify-center sm:overflow-visible sm:px-0 [&>li:first-child]:ml-auto [&>li:last-child]:mr-auto">
 	{#each items as tech (tech.name)}
 		<li class="shrink-0 snap-start">
 			<button
@@ -14,9 +14,19 @@
 				onclick={() => onselect(tech)}
 				aria-haspopup="dialog"
 			>
-				<span class="grid size-9 place-items-center rounded-field bg-neutral text-sm text-neutral-content">
-					{tech.short}
-				</span>
+				{#if tech.logo}
+					<img
+						src={tech.logo}
+						alt=""
+						class="h-9 w-auto max-w-28 rounded-field object-contain"
+						loading="lazy"
+												height="36"
+					/>
+				{:else}
+					<span class="grid size-9 place-items-center rounded-field bg-neutral text-sm text-neutral-content">
+						{tech.short}
+					</span>
+				{/if}
 				{tech.name}
 			</button>
 		</li>

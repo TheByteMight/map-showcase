@@ -16,6 +16,8 @@ Landing page ("візитівка") for the open-source Campus Map project (Byte
 
 ## Typography (strict)
 
+Tech logos: `src/lib/assets/tech/*.webp` (converted via ffmpeg, 256px; `logo.webp` is the ByteMight logo). SvelteKit has no logo yet → monogram fallback.
+
 Fonts load from Google Fonts (Cyrillic subset) in `src/app.html`. Tokens are defined in `@theme` in `layout.css`:
 
 | Token            | Family                 | Use                                                                                                                                          |
@@ -31,7 +33,7 @@ Base layer already applies `font-sans` to body and `font-display font-bold` (+ `
 Centered daisyUI hero on `bg-base-200`: mono badges row, H1 "Campus Map" (ExtraBold), description, `mockup-code` with install/dev commands, GitHub button.
 
 ## Visual style
-Technical minimalism, derived from the monochrome ByteMight logo (`src/lib/assets/logo_BM.jpg`, cropped via `object-cover` in a fixed aspect box; `mix-blend-multiply` on grid backgrounds). Custom daisyUI theme `bytemight` in `layout.css`: base-100 `#FFFFFF`, base-200 `#F4F4F5`, base-300 `#E4E4E7` (thin borders), text `#09090B`, single accent `primary #2563EB` for interactive elements only. Small radii, no shadows/depth. `bg-grid` utility = blueprint grid backdrop (hero logo, architecture). Mobile-first; sections use `max-w-6xl px-4`, `py-16 sm:py-24`, `scroll-mt-16` for the sticky header.
+Technical minimalism, derived from the monochrome ByteMight logo (`src/lib/assets/logo.webp`, cropped via `object-cover` in a fixed aspect box; `mix-blend-multiply` on grid backgrounds). Custom daisyUI theme `bytemight` in `layout.css`: base-100 `#FFFFFF`, base-200 `#F4F4F5`, base-300 `#E4E4E7` (thin borders), text `#09090B`, single accent `primary #2563EB` for interactive elements only. Small radii, no shadows/depth. `bg-grid` utility = blueprint grid backdrop (hero logo, architecture). Mobile-first; sections use `max-w-6xl px-4`, `py-16 sm:py-24`, `scroll-mt-16` for the sticky header.
 
 ## Structure (Page → Sections → Blocks)
 ```
