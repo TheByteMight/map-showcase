@@ -55,3 +55,6 @@ Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.
 ## Section heights
 Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections (ProblemSolution, HowItWorks, Architecture): `min-h-svh`. Compact sections (TechStack, Team): `min-h-[50svh]`. All use `flex flex-col justify-center` with a `w-full` container; `min-h` (not fixed) so content never clips on mobile.
 Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette); `initials` in content.ts are currently unused.
+
+## Contact
+`ContactSection` (before Footer, no min-height): one `card bg-base-200 border` with `FeedbackInfoBlock` (mono badge, copy-email button + toast) and `FeedbackFormBlock` (subject select + textarea → prefilled `mailto:` link, no backend). E-mail: `TEAMLEAD_EMAIL` in `config.ts`; subjects: `FEEDBACK_SUBJECTS` in `content.ts`.

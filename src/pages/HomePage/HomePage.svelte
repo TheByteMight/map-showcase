@@ -1,5 +1,6 @@
 <script lang="ts">
 	import ArchitectureSection from './sections/ArchitectureSection/ArchitectureSection.svelte';
+	import ContactSection from './sections/ContactSection/ContactSection.svelte';
 	import FooterSection from './sections/FooterSection/FooterSection.svelte';
 	import HeaderSection from './sections/HeaderSection/HeaderSection.svelte';
 	import HeroSection from './sections/HeroSection/HeroSection.svelte';
@@ -17,5 +18,6 @@
 	<TechStackSection />
 	<TeamSection />
 	<ArchitectureSection />
+	<ContactSection />
 </main>
 <FooterSection />
