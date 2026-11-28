@@ -1,16 +1,15 @@
 <script lang="ts">
+	import './CircuitDecorationBlock.css';
+
 	let { side }: { side: 'left' | 'right' } = $props();
 </script>
 
 <!-- Decorative navigation-graph / circuit illustration inspired by the "M" mark. -->
 <div
-	class="pointer-events-none absolute inset-y-0 w-1/3 max-w-xs opacity-5 select-none md:w-1/4 {side ===
-	'left'
-		? 'left-0 md:opacity-15 [mask-image:linear-gradient(to_right,black,transparent)]'
-		: 'right-0 scale-x-[-1] md:opacity-10 [mask-image:linear-gradient(to_right,black,transparent)]'}"
+	class="circuit-dec-root {side === 'left' ? 'circuit-dec-left' : 'circuit-dec-right'}"
 	aria-hidden="true"
 >
-	<svg class="size-full" viewBox="0 0 240 400" preserveAspectRatio="xMinYMid slice" fill="none">
+	<svg class="circuit-dec-svg" viewBox="0 0 240 400" preserveAspectRatio="xMinYMid slice" fill="none">
 		<g stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
 			<path d="M0 60H70L100 90H170" />
 			<path d="M0 140H40L80 180V250L120 290H200" />

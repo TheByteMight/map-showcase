@@ -1,0 +1,13 @@
+@reference "../../../../routes/layout.css";
+
+.contact-root {
+	@apply scroll-mt-16 py-16 sm:py-20;
+}
+
+.contact-container {
+	@apply mx-auto max-w-6xl px-4;
+}
+
+.contact-banner {
+	@apply reveal-on-scroll relative overflow-hidden rounded-2xl border border-base-300 bg-[#09090B] px-6 py-16 text-center text-white motion-reduce:transform-none motion-reduce:transition-none md:py-20;
+}

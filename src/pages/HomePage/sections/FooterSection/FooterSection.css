@@ -1,0 +1,33 @@
+@reference "../../../../routes/layout.css";
+
+.footer-root {
+	@apply border-t border-base-300 bg-base-100;
+}
+
+.footer-container {
+	@apply footer mx-auto max-w-6xl items-center gap-4 px-4 py-8 sm:footer-horizontal;
+}
+
+.footer-title {
+	@apply font-display text-lg font-bold;
+}
+
+.footer-meta {
+	@apply font-mono text-sm text-base-content/60;
+}
+
+.footer-creator {
+	@apply text-sm text-base-content/60;
+}
+
+.footer-nav {
+	@apply sm:place-self-center sm:justify-self-end;
+}
+
+.footer-btn {
+	@apply btn btn-outline btn-sm rounded-xl;
+}
+
+.footer-btn-icon {
+	@apply size-4;
+}
