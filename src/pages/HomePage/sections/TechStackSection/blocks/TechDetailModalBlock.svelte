@@ -1,4 +1,5 @@
 <script lang="ts">
+	import './TechDetailModalBlock.css';
 	import type { Tech } from '#lib/content.js';
 
 	let { tech, onclose }: { tech: Tech | null; onclose: () => void } = $props();
@@ -12,16 +13,16 @@
 	});
 </script>
 
-<dialog bind:this={dialog} class="modal modal-bottom sm:modal-middle" {onclose}>
-	<div class="modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none">
+<dialog bind:this={dialog} class="tech-modal" {onclose}>
+	<div class="tech-modal-box">
 		{#if tech}
-			<span class="badge badge-outline rounded-md font-mono">{tech.role}</span>
-			<h3 class="mt-3 text-2xl">{tech.name}</h3>
-			<p class="py-4 leading-relaxed text-base-content/70">{tech.why}</p>
+			<span class="tech-modal-badge">{tech.role}</span>
+			<h3 class="tech-modal-title">{tech.name}</h3>
+			<p class="tech-modal-why">{tech.why}</p>
 		{/if}
-		<div class="modal-action">
-			<form method="dialog"><button class="btn rounded-xl">Закрити</button></form>
+		<div class="tech-modal-action">
+			<form method="dialog"><button class="tech-modal-close-btn">Закрити</button></form>
 		</div>
 	</div>
-	<form method="dialog" class="modal-backdrop"><button aria-label="Закрити">close</button></form>
+	<form method="dialog" class="tech-modal-backdrop"><button aria-label="Закрити">close</button></form>
 </dialog>

@@ -1,0 +1,33 @@
+@reference "../../../../../routes/layout.css";
+
+.tech-modal {
+	@apply modal modal-bottom sm:modal-middle;
+}
+
+.tech-modal-box {
+	@apply modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none;
+}
+
+.tech-modal-badge {
+	@apply badge badge-outline rounded-md font-mono;
+}
+
+.tech-modal-title {
+	@apply mt-3 text-2xl;
+}
+
+.tech-modal-why {
+	@apply py-4 leading-relaxed text-base-content/70;
+}
+
+.tech-modal-action {
+	@apply modal-action;
+}
+
+.tech-modal-close-btn {
+	@apply btn rounded-xl;
+}
+
+.tech-modal-backdrop {
+	@apply modal-backdrop;
+}

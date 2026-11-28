@@ -1,20 +1,21 @@
 <script lang="ts">
+	import './TeamSection.css';
 	import { reveal } from '#lib/actions/reveal.js';
 	import CircuitAccent from '#lib/components/CircuitAccent.svelte';
 	import { TEAM, TEAM_NAME } from '#lib/config.js';
 	import MemberCardBlock from './blocks/MemberCardBlock.svelte';
 </script>
 
-<section id="team" class="relative flex min-h-[50svh] flex-col justify-center overflow-hidden scroll-mt-16 border-t border-base-300 py-16 sm:py-24">
+<section id="team" class="team-root">
 	<CircuitAccent position="bottom-right" />
-	<div class="relative z-10 mx-auto flex w-full max-w-6xl flex-col gap-8 px-4">
-		<div>
-			<h2 class="text-3xl sm:text-4xl">Команда <span class="font-mono text-2xl text-primary">{TEAM_NAME}</span></h2>
+	<div class="team-container">
+		<div class="team-header">
+			<h2 class="team-title">Команда <span class="team-name-accent">{TEAM_NAME}</span></h2>
 		</div>
-		<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+		<div class="team-grid">
 			{#each TEAM as member, i (`${member.handle}-${i}`)}
 				<div
-					class="reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none"
+					class="team-reveal-item"
 					use:reveal={{ delay: (i + 1) * 75 }}
 				>
 					<MemberCardBlock {member} />
