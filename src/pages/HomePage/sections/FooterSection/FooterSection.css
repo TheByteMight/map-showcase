@@ -13,7 +13,15 @@
 }
 
 .footer-meta {
-	@apply font-mono text-sm text-base-content/60;
+	@apply flex flex-wrap items-center gap-1.5 font-mono text-sm text-base-content/60;
+}
+
+.footer-copy-wrap {
+	@apply inline-flex items-center gap-1;
+}
+
+.footer-copyright-icon {
+	@apply size-3.5 shrink-0;
 }
 
 .footer-creator {
