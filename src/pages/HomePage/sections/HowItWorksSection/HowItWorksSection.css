@@ -1,0 +1,21 @@
+@reference "../../../../routes/layout.css";
+
+.how-it-works-root {
+	@apply relative flex min-h-[50svh] flex-col justify-center overflow-hidden scroll-mt-16 border-t border-base-300 py-16 sm:py-24;
+}
+
+.how-it-works-container {
+	@apply relative z-10 mx-auto flex w-full max-w-6xl flex-col gap-10 px-4;
+}
+
+.how-it-works-header {
+	/* Header wrapper */
+}
+
+.how-it-works-title {
+	@apply text-3xl sm:text-4xl;
+}
+
+.how-it-works-desc {
+	@apply mt-3 max-w-2xl leading-relaxed text-base-content/70;
+}

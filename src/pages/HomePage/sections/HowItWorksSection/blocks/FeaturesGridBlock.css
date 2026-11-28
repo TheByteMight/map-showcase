@@ -1,0 +1,25 @@
+@reference "../../../../../routes/layout.css";
+
+.features-grid {
+	@apply grid gap-4 sm:grid-cols-3;
+}
+
+.feature-card {
+	@apply reveal-on-scroll card rounded-2xl border border-base-300 bg-base-100 motion-reduce:transform-none motion-reduce:transition-none;
+}
+
+.feature-card-body {
+	@apply card-body gap-3;
+}
+
+.feature-number {
+	@apply font-display text-3xl font-extrabold text-primary;
+}
+
+.feature-title {
+	@apply card-title text-lg;
+}
+
+.feature-text {
+	@apply leading-relaxed text-base-content/70;
+}

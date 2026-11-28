@@ -1,0 +1,9 @@
+@reference "../../../../../routes/layout.css";
+
+.analog-link-wrapper {
+	@apply reveal-on-scroll flex justify-end motion-reduce:transform-none motion-reduce:transition-none;
+}
+
+.analog-link {
+	@apply link text-sm font-medium link-hover link-primary;
+}
