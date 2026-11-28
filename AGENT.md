@@ -40,11 +40,26 @@ Technical minimalism, derived from the monochrome ByteMight logo (`src/lib/asset
 ## Structure (Page → Sections → Blocks)
 ```
 src/pages/HomePage/HomePage.svelte      # composes sections; mounted in src/routes/+page.svelte
+src/pages/HomePage/HomePage.css
 src/pages/HomePage/sections/<Name>Section/<Name>Section.svelte
+src/pages/HomePage/sections/<Name>Section/<Name>Section.css
 src/pages/HomePage/sections/<Name>Section/blocks/<Name>Block.svelte
+src/pages/HomePage/sections/<Name>Section/blocks/<Name>Block.css
 ```
 Sections: Header (NavMenuBlock desktop/mobile dropdown), Hero (HeroContentBlock, HeroLogoBlock), ProblemSolution (ProblemQuoteBlock, MapDiffBlock — daisyUI `diff`), HowItWorks (FeaturesGridBlock, AnalogLinkBlock (plain right-aligned link under the cards, no card)), TechStack (TechHorizontalListBlock (2/4-col centered card grid with ↗ hint), TechDetailModalBlock — `<dialog>` modal, state `selected` lives in the section), Team (MemberCardBlock; grid 1/2/4 cols), Architecture (interactive topological graph: `CloudflareDiagramBlock`, `ArchNodeCardBlock`, `ArchNodeIconBlock`, `ArchDetailModalBlock` (`modal-bottom sm:modal-middle`); 4 clickable nodes — Frontend & Routing Engine (Pages) → Core Data & Sync API (Workers) + AI Assistant Worker (Workers AI), with Core Data branching to D1 & R2 storage infra sub-node and dashed University Data Source external adapter; pulsing dots on connectors; heading has Cloudflare icon `assets/cloudflare.svg`), Contact, Footer.
 Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.g. `#lib/content.js`), `#pages/*` → `src/pages/*`.
+
+## Стилізація та архітектура CSS (суворе правило)
+
+- **Розмежування розмітки та стилів**: Заборонено описувати Tailwind utility-класи безпосередньо в шаблоні/розмітці (`class="..."`). У розмітці вказуються виключно семантичні імена класів (наприклад, `.hero-title`, `.member-card`, `.cf-pulse-dot`).
+- **Окремі файли стилів за рівнями**: Кожен рівень має свій призначений `.css` файл поруч із відповідним `.svelte` компонентом:
+  - Рівень сторінки: `src/pages/<Page>/<Page>.css` (наприклад, `HomePage.css`)
+  - Рівень секції: `src/pages/<Page>/sections/<Name>Section/<Name>Section.css`
+  - Рівень блоку: `src/pages/<Page>/sections/<Name>Section/blocks/<Name>Block.css`
+  - Спільні компоненти: `src/lib/components/<Name>.css` (наприклад, `CircuitAccent.css`, `GithubIcon.css`)
+- **Підключення через @reference**: Файли стилів імпортуються в компонент (`import './<Name>.css'`) та посилаються на центральну тему через директиву Tailwind CSS v4 `@reference "<шлях>/layout.css";`, компонуючи стилі за допомогою `@apply` або стандартних CSS властивостей.
+- **Перевикористання стилів (DRY)**: Повторювані візуальні елементи (бейджі, кнопки, анімаційні маркери, картки, сітки, кутові мітки) виносяться в багаторазові класи з модифікаторами, уникаючи дублювання опису стилів у розмітці.
+- **Незмінність візуального вигляду**: Візуальні параметри, адаптивна сітка, кольори, розміри шрифтів та інтерактивні стани залишаються на 100% ідентичними.
 
 ## Editable content
 - `.env.example` — template of `PUBLIC_*` deploy variables (`PUBLIC_REPO_URL`, `PUBLIC_ANALOG_URL`, `PUBLIC_TEAMLEAD_EMAIL`, `PUBLIC_TEAM_MEMBERS` as comma-separated `github_handle:Role` pairs, optional `PUBLIC_PROJECT_NAME`, `PUBLIC_TEAM_NAME`, `PUBLIC_SITE_URL`), exposed via `vite.config.ts` (`envPrefix: ["VITE_", "PUBLIC_"]`) and read in `src/lib/config.ts` with local fallbacks.

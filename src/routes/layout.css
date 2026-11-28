@@ -80,7 +80,7 @@
 }
 
 /* Scroll-reveal states managed by src/lib/actions/reveal.ts */
-.reveal-on-scroll {
+@utility reveal-on-scroll {
 	opacity: 0;
 	transform: translateY(1rem);
 	transition-property: opacity, transform;
