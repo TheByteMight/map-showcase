@@ -1,0 +1,5 @@
+@reference "../../../../../routes/layout.css";
+
+.arch-node-icon-default {
+	@apply size-5;
+}

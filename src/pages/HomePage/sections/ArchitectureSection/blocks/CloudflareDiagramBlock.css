@@ -1,0 +1,171 @@
+@reference "../../../../../routes/layout.css";
+
+/* Desktop grid */
+.cf-diagram-desktop {
+	@apply hidden lg:grid lg:grid-cols-[minmax(0,1fr)_36px_minmax(0,2.3fr)] lg:gap-y-6;
+}
+
+.cf-reveal-item {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none;
+}
+
+.cf-desktop-col1 {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none row-span-2 flex items-center self-center;
+}
+
+.cf-node-wrapper {
+	@apply min-w-0 flex-1;
+}
+
+.cf-desktop-stub {
+	@apply relative h-0.5 w-6 shrink-0 bg-primary/50;
+}
+
+.cf-desktop-stub-short {
+	@apply relative h-0.5 w-5 shrink-0 bg-primary/50;
+}
+
+/* Pulsing dots */
+.cf-pulse-dot {
+	@apply absolute top-1/2 left-1/2 size-2 -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full bg-primary motion-reduce:animate-none;
+}
+
+.cf-pulse-dot-zinc {
+	@apply absolute top-1/2 left-1/2 size-2 -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full bg-zinc-500 motion-reduce:animate-none;
+}
+
+.cf-pulse-dot-sm {
+	@apply absolute top-1/2 left-1/2 size-1.5 -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full bg-primary motion-reduce:animate-none;
+}
+
+.cf-pulse-dot-sm-zinc {
+	@apply absolute top-1/2 left-1/2 size-1.5 -translate-x-1/2 -translate-y-1/2 animate-pulse rounded-full bg-zinc-500 motion-reduce:animate-none;
+}
+
+/* Connectors */
+.cf-conn-box {
+	@apply relative;
+}
+
+.cf-conn-v-down-6 {
+	@apply absolute top-1/2 -bottom-6 left-0 w-0.5 bg-primary/50;
+}
+
+.cf-conn-v-down-2 {
+	@apply absolute top-1/2 -bottom-2 left-0 w-0.5 bg-primary/50;
+}
+
+.cf-conn-v-up-2-dashed {
+	@apply absolute -top-2 bottom-1/2 left-0 w-0.5 border-l-2 border-dashed border-zinc-400;
+}
+
+.cf-conn-v-up-0 {
+	@apply absolute top-0 bottom-1/2 left-0 w-0.5 bg-primary/50;
+}
+
+.cf-conn-h-row {
+	@apply absolute inset-x-0 top-1/2 flex -translate-y-1/2 items-center;
+}
+
+.cf-conn-line {
+	@apply relative h-0.5 flex-1 bg-primary/50;
+}
+
+.cf-conn-line-dashed {
+	@apply relative h-0 flex-1 border-t-2 border-dashed border-zinc-400;
+}
+
+.cf-arrow-primary {
+	@apply -ml-1 size-3 shrink-0 text-primary;
+}
+
+.cf-arrow-zinc {
+	@apply -ml-1 size-3 shrink-0 text-zinc-500;
+}
+
+/* Right subgrid */
+.cf-desktop-subgrid {
+	@apply grid grid-cols-[minmax(0,1fr)_36px_minmax(0,1.05fr)] gap-y-4;
+}
+
+.cf-desktop-subgrid-row2 {
+	@apply grid grid-cols-[minmax(0,1fr)_36px_minmax(0,1.05fr)];
+}
+
+.cf-desktop-core-api {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none row-span-2 flex items-center self-center;
+}
+
+.cf-desktop-ai-worker {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none pr-5;
+}
+
+/* Storage card */
+.cf-storage-card {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none flex flex-col justify-center rounded-xl border border-base-300 bg-base-100/90 p-3.5;
+}
+
+.cf-storage-header {
+	@apply flex items-center gap-2;
+}
+
+.cf-storage-icon-box {
+	@apply grid size-7 shrink-0 place-items-center rounded-lg bg-base-200 text-base-content;
+}
+
+.cf-storage-icon-svg {
+	@apply size-4;
+}
+
+.cf-storage-title {
+	@apply font-display text-sm font-bold;
+}
+
+.cf-storage-badges {
+	@apply mt-2.5 flex flex-wrap gap-1.5;
+}
+
+.cf-storage-badge {
+	@apply badge badge-outline badge-xs rounded-md font-mono;
+}
+
+/* Mobile tree */
+.cf-diagram-mobile {
+	@apply flex flex-col lg:hidden;
+}
+
+.cf-mobile-stem-primary {
+	@apply ml-5 h-6 w-0.5 bg-primary/50;
+}
+
+.cf-mobile-stem-primary-sm {
+	@apply ml-5 h-4 w-0.5 bg-primary/40;
+}
+
+.cf-mobile-branches {
+	@apply ml-5 flex flex-col gap-5 border-l-2 border-primary/50 pl-5;
+}
+
+.cf-mobile-subbranches {
+	@apply ml-5 flex flex-col gap-3 border-l-2 border-dashed border-zinc-400 pl-5;
+}
+
+.cf-mobile-tap-box {
+	@apply absolute top-8 -left-5 flex w-5 -translate-y-1/2 items-center;
+}
+
+.cf-mobile-tap-box-center {
+	@apply absolute top-1/2 -left-5 flex w-5 -translate-y-1/2 items-center;
+}
+
+.cf-mobile-arrow-primary {
+	@apply -ml-1 size-2.5 shrink-0 text-primary;
+}
+
+.cf-mobile-arrow-zinc {
+	@apply -ml-1 size-2.5 shrink-0 text-zinc-500;
+}
+
+.cf-mobile-storage-card {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none rounded-xl border border-base-300 bg-base-100/90 p-3.5;
+}

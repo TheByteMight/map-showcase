@@ -1,4 +1,5 @@
 <script lang="ts">
+	import './ArchDetailModalBlock.css';
 	import type { ArchNode } from '#lib/content.js';
 	import ArchNodeIconBlock from './ArchNodeIconBlock.svelte';
 
@@ -13,40 +14,40 @@
 	});
 </script>
 
-<dialog bind:this={dialog} class="modal modal-bottom sm:modal-middle" {onclose}>
-	<div class="modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none">
+<dialog bind:this={dialog} class="arch-modal" {onclose}>
+	<div class="arch-modal-box">
 		{#if node}
-			<div class="flex items-start gap-3.5">
+			<div class="arch-modal-header">
 				<span
-					class="grid size-11 shrink-0 place-items-center rounded-lg {node.external
-						? 'border border-dashed border-zinc-400 bg-base-200 text-base-content/80'
-						: 'bg-primary/10 text-primary'}"
+					class="arch-modal-icon-wrapper {node.external
+						? 'arch-modal-icon-external'
+						: 'arch-modal-icon-internal'}"
 				>
-					<ArchNodeIconBlock kind={node.id} class="size-6" />
+					<ArchNodeIconBlock kind={node.id} class="arch-modal-icon-svg" />
 				</span>
-				<div class="min-w-0">
+				<div class="arch-modal-header-content">
 					<span
-						class="badge badge-sm rounded-md font-mono {node.external
-							? 'badge-outline border-zinc-400'
-							: 'badge-neutral'}"
+						class="arch-modal-platform {node.external
+							? 'arch-modal-platform-external'
+							: 'arch-modal-platform-internal'}"
 					>
 						{node.modalPlatform}
 					</span>
-					<h3 class="mt-2 text-xl sm:text-2xl">{node.title}</h3>
+					<h3 class="arch-modal-title">{node.title}</h3>
 				</div>
 			</div>
 
-			<p class="py-4 leading-relaxed text-base-content/75">{node.description}</p>
+			<p class="arch-modal-desc">{node.description}</p>
 
-			<ul class="flex flex-wrap gap-2">
+			<ul class="arch-modal-tags">
 				{#each node.tags as tag (tag)}
-					<li class="badge badge-outline rounded-md font-mono text-xs">{tag}</li>
+					<li class="arch-modal-tag">{tag}</li>
 				{/each}
 			</ul>
 		{/if}
-		<div class="modal-action">
-			<form method="dialog"><button class="btn rounded-xl">Закрити</button></form>
+		<div class="arch-modal-action">
+			<form method="dialog"><button class="arch-modal-close-btn">Закрити</button></form>
 		</div>
 	</div>
-	<form method="dialog" class="modal-backdrop"><button aria-label="Закрити">close</button></form>
+	<form method="dialog" class="arch-modal-backdrop"><button aria-label="Закрити">close</button></form>
 </dialog>

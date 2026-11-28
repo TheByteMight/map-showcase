@@ -1,9 +1,10 @@
 <script lang="ts">
+	import './ArchNodeIconBlock.css';
 	import type { ArchNodeId } from '#lib/content.js';
 
 	type IconKind = ArchNodeId | 'storage-d1' | 'storage-r2';
 
-	let { kind, class: className = 'size-5' }: { kind: IconKind; class?: string } = $props();
+	let { kind, class: className = 'arch-node-icon-default' }: { kind: IconKind; class?: string } = $props();
 </script>
 
 {#if kind === 'frontend'}

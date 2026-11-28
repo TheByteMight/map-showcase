@@ -1,0 +1,73 @@
+@reference "../../../../../routes/layout.css";
+
+.arch-modal {
+	@apply modal modal-bottom sm:modal-middle;
+}
+
+.arch-modal-box {
+	@apply modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none;
+}
+
+.arch-modal-header {
+	@apply flex items-start gap-3.5;
+}
+
+.arch-modal-icon-wrapper {
+	@apply grid size-11 shrink-0 place-items-center rounded-lg;
+}
+
+.arch-modal-icon-internal {
+	@apply bg-primary/10 text-primary;
+}
+
+.arch-modal-icon-external {
+	@apply border border-dashed border-zinc-400 bg-base-200 text-base-content/80;
+}
+
+.arch-modal-icon-svg {
+	@apply size-6;
+}
+
+.arch-modal-header-content {
+	@apply min-w-0;
+}
+
+.arch-modal-platform {
+	@apply badge badge-sm rounded-md font-mono;
+}
+
+.arch-modal-platform-internal {
+	@apply badge-neutral;
+}
+
+.arch-modal-platform-external {
+	@apply badge-outline border-zinc-400;
+}
+
+.arch-modal-title {
+	@apply mt-2 text-xl sm:text-2xl;
+}
+
+.arch-modal-desc {
+	@apply py-4 leading-relaxed text-base-content/75;
+}
+
+.arch-modal-tags {
+	@apply flex flex-wrap gap-2;
+}
+
+.arch-modal-tag {
+	@apply badge badge-outline rounded-md font-mono text-xs;
+}
+
+.arch-modal-action {
+	@apply modal-action;
+}
+
+.arch-modal-close-btn {
+	@apply btn rounded-xl;
+}
+
+.arch-modal-backdrop {
+	@apply modal-backdrop;
+}

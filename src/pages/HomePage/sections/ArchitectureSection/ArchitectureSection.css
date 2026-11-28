@@ -1,0 +1,25 @@
+@reference "../../../../routes/layout.css";
+
+.arch-root {
+	@apply flex min-h-svh scroll-mt-16 flex-col justify-center border-t border-base-300 bg-base-200 bg-grid py-16 sm:py-24;
+}
+
+.arch-container {
+	@apply mx-auto flex w-full max-w-6xl flex-col gap-10 px-4;
+}
+
+.arch-header {
+	/* Header wrapper */
+}
+
+.arch-title {
+	@apply flex items-center gap-3 text-3xl sm:text-4xl;
+}
+
+.arch-title-logo {
+	@apply h-8 w-auto sm:h-10;
+}
+
+.arch-desc {
+	@apply mt-3 max-w-2xl leading-relaxed text-base-content/70;
+}
