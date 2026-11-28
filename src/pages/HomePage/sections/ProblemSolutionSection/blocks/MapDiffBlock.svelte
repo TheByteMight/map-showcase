@@ -1,11 +1,25 @@
+<script lang="ts">
+	import digitalPlan from '#lib/assets/plan-digital.svg';
+	import paperPlan from '#lib/assets/plan-paper.webp';
+</script>
+
 <figure class="flex flex-col gap-3">
 	<!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-	<div class="diff aspect-16/10 rounded-2xl border border-base-300" tabindex="0" role="group" aria-label="Порівняння паперового плану та цифрової мапи">
+	<div
+		class="diff aspect-1104/448 rounded-2xl border border-base-300 bg-white"
+		tabindex="0"
+		role="group"
+		aria-label="Порівняння паперового плану та цифрової мапи"
+	>
 		<div class="diff-item-1" role="img" aria-label="Цифрова мапа">
-			<img src="/placeholders/map-digital.svg" alt="Оцифрована інтерактивна мапа з прокладеним маршрутом" />
+			<img
+				src={digitalPlan}
+				alt="Оцифрована інтерактивна мапа з прокладеним маршрутом"
+				class="size-full object-cover"
+			/>
 		</div>
 		<div class="diff-item-2" role="img" aria-label="Паперовий план поверху">
-			<img src="/placeholders/floor-plan-paper.svg" alt="Звичайний паперовий план поверху" />
+			<img src={paperPlan} alt="Звичайний паперовий план поверху" class="size-full object-cover" />
 		</div>
 		<div class="diff-resizer"></div>
 	</div>
