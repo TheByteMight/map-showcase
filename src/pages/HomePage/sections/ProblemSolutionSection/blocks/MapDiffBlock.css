@@ -1,0 +1,25 @@
+@reference "../../../../../routes/layout.css";
+
+.map-diff-figure {
+	@apply flex flex-col gap-3;
+}
+
+.map-diff-container {
+	@apply diff aspect-1104/448 rounded-2xl border border-base-300 bg-white;
+}
+
+.map-diff-item-digital {
+	@apply diff-item-1;
+}
+
+.map-diff-item-paper {
+	@apply diff-item-2;
+}
+
+.map-diff-resizer {
+	@apply diff-resizer;
+}
+
+.map-diff-caption {
+	@apply flex justify-between gap-2 font-mono text-xs text-base-content/60;
+}
