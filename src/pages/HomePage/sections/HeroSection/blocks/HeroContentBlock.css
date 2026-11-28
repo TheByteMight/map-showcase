@@ -1,0 +1,37 @@
+@reference "../../../../../routes/layout.css";
+
+.hero-content-root {
+	@apply flex flex-col items-start gap-6;
+}
+
+.hero-title {
+	@apply text-4xl leading-tight font-extrabold sm:text-5xl lg:text-6xl;
+}
+
+.hero-description {
+	@apply max-w-xl text-lg leading-relaxed text-base-content/70;
+}
+
+.hero-badges {
+	@apply flex flex-wrap gap-2 font-mono;
+}
+
+.hero-badge {
+	@apply badge badge-outline rounded-md font-mono;
+}
+
+.hero-actions {
+	@apply flex flex-wrap gap-3;
+}
+
+.hero-btn-primary {
+	@apply btn btn-primary rounded-xl;
+}
+
+.hero-btn-primary-icon {
+	@apply size-5;
+}
+
+.hero-btn-outline {
+	@apply btn btn-outline rounded-xl;
+}

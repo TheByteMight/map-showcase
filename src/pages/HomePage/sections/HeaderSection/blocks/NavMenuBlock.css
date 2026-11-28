@@ -1,0 +1,21 @@
+@reference "../../../../../routes/layout.css";
+
+.nav-desktop-menu {
+	@apply menu menu-horizontal gap-1 px-1;
+}
+
+.nav-dropdown {
+	@apply dropdown dropdown-end;
+}
+
+.nav-dropdown-btn {
+	@apply btn btn-ghost btn-square rounded-xl;
+}
+
+.nav-dropdown-icon {
+	@apply size-5;
+}
+
+.nav-dropdown-menu {
+	@apply menu z-10 mt-3 w-56 rounded-xl border border-base-300 bg-base-100 p-2 shadow-sm;
+}

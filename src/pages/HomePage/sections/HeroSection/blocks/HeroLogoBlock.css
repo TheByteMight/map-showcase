@@ -1,0 +1,33 @@
+@reference "../../../../../routes/layout.css";
+
+.hero-logo-box {
+	@apply relative flex aspect-square w-full max-w-md items-center justify-center overflow-hidden rounded-2xl border border-base-300 bg-base-200 bg-grid p-6 lg:max-w-none;
+}
+
+.hero-logo-corner {
+	@apply absolute size-3 border-base-content;
+}
+
+.hero-logo-corner-tl {
+	@apply top-3 left-3 border-t-2 border-l-2;
+}
+
+.hero-logo-corner-tr {
+	@apply top-3 right-3 border-t-2 border-r-2;
+}
+
+.hero-logo-corner-bl {
+	@apply bottom-3 left-3 border-b-2 border-l-2;
+}
+
+.hero-logo-corner-br {
+	@apply right-3 bottom-3 border-r-2 border-b-2;
+}
+
+.hero-logo-version {
+	@apply absolute bottom-3 left-1/2 -translate-x-1/2 bg-base-200 px-2 font-mono text-xs text-base-content/50;
+}
+
+.hero-logo-image {
+	@apply w-full mix-blend-multiply;
+}

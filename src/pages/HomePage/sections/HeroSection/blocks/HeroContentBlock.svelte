@@ -1,24 +1,25 @@
 <script lang="ts">
+	import './HeroContentBlock.css';
 	import GithubIcon from '#lib/components/GithubIcon.svelte';
 	import { LICENSE_NAME, REPO_URL } from '#lib/config.js';
 </script>
 
-<div class="flex flex-col items-start gap-6">
-	<h1 class="text-4xl leading-tight font-extrabold sm:text-5xl lg:text-6xl">
+<div class="hero-content-root">
+	<h1 class="hero-title">
 		Віртуальна навігаційна мапа закладу освіти
 	</h1>
-	<p class="max-w-xl text-lg leading-relaxed text-base-content/70">
+	<p class="hero-description">
 		Зручна навігація корпусами, пошук аудиторій та миттєве прокладання маршрутів закладом.
 	</p>
-	<div class="flex flex-wrap gap-2 font-mono">
-		<span class="badge badge-outline rounded-md font-mono">Open Source</span>
-		<span class="badge badge-outline rounded-md font-mono">{LICENSE_NAME}</span>
+	<div class="hero-badges">
+		<span class="hero-badge">Open Source</span>
+		<span class="hero-badge">{LICENSE_NAME}</span>
 	</div>
-	<div class="flex flex-wrap gap-3">
-		<a class="btn btn-primary rounded-xl" href={REPO_URL} target="_blank" rel="noreferrer">
-			<GithubIcon class="size-5" />
+	<div class="hero-actions">
+		<a class="hero-btn-primary" href={REPO_URL} target="_blank" rel="noreferrer">
+			<GithubIcon class="hero-btn-primary-icon" />
 			Перейти до коду
 		</a>
-		<a class="btn btn-outline rounded-xl" href="#how-it-works">Як це працює</a>
+		<a class="hero-btn-outline" href="#how-it-works">Як це працює</a>
 	</div>
 </div>
