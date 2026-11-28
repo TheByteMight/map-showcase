@@ -1,4 +1,5 @@
 <script lang="ts">
+	import './HomePage.css';
 	import ArchitectureSection from './sections/ArchitectureSection/ArchitectureSection.svelte';
 	import ContactSection from './sections/ContactSection/ContactSection.svelte';
 	import FooterSection from './sections/FooterSection/FooterSection.svelte';
@@ -11,7 +12,7 @@
 </script>
 
 <HeaderSection />
-<main>
+<main class="home-main">
 	<HeroSection />
 	<ProblemSolutionSection />
 	<HowItWorksSection />

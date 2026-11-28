@@ -1,4 +1,6 @@
 <script lang="ts">
+	import './CircuitAccent.css';
+
 	type Position = 'top-right' | 'bottom-left' | 'bottom-right' | 'top-left';
 
 	let {
@@ -10,25 +12,19 @@
 	} = $props();
 
 	const posClasses: Record<Position, string> = {
-		'top-right':
-			'top-0 right-0 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)]',
-		'top-left':
-			'top-0 left-0 -scale-x-100 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)]',
-		'bottom-right':
-			'right-0 bottom-0 -scale-y-100 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)]',
-		'bottom-left':
-			'bottom-0 left-0 -scale-x-100 -scale-y-100 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)]',
+		'top-right': 'circuit-accent-top-right',
+		'top-left': 'circuit-accent-top-left',
+		'bottom-right': 'circuit-accent-bottom-right',
+		'bottom-left': 'circuit-accent-bottom-left',
 	};
 </script>
 
 <!-- Subtle circuit / navigation-graph corner accent inspired by the ByteMight logo -->
 <div
-	class="pointer-events-none absolute z-0 w-56 opacity-60 select-none sm:w-72 md:w-88 md:opacity-100 {posClasses[
-		position
-	]} {className}"
+	class="circuit-accent-root {posClasses[position]} {className}"
 	aria-hidden="true"
 >
-	<svg class="h-auto w-full text-base-content" viewBox="0 0 320 220" fill="none">
+	<svg class="circuit-accent-svg" viewBox="0 0 320 220" fill="none">
 		<!-- Monochrome circuit traces -->
 		<g
 			stroke="currentColor"

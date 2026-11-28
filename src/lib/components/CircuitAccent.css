@@ -1,0 +1,25 @@
+@reference "../../routes/layout.css";
+
+.circuit-accent-root {
+	@apply pointer-events-none absolute z-0 w-56 opacity-60 select-none sm:w-72 md:w-88 md:opacity-100;
+}
+
+.circuit-accent-top-right {
+	@apply top-0 right-0 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)];
+}
+
+.circuit-accent-top-left {
+	@apply top-0 left-0 -scale-x-100 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)];
+}
+
+.circuit-accent-bottom-right {
+	@apply right-0 bottom-0 -scale-y-100 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)];
+}
+
+.circuit-accent-bottom-left {
+	@apply bottom-0 left-0 -scale-x-100 -scale-y-100 [mask-image:radial-gradient(ellipse_at_top_right,black_25%,transparent_75%)];
+}
+
+.circuit-accent-svg {
+	@apply h-auto w-full text-base-content;
+}

@@ -1,5 +1,7 @@
 <script lang="ts">
-	let { class: className = 'size-5' }: { class?: string } = $props();
+	import './GithubIcon.css';
+
+	let { class: className = 'github-icon-default' }: { class?: string } = $props();
 </script>
 
 <svg class={className} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
