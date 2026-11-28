@@ -19,6 +19,36 @@ export const NAV_LINKS: NavLink[] = [
 	{ id: "architecture", label: "Архітектура" },
 ];
 
+export type ProblemCardId = "navigation" | "time" | "map";
+
+export type ProblemCard = {
+	id: ProblemCardId;
+	title: string;
+	text: string;
+	kind: "problem" | "solution";
+};
+
+export const PROBLEM_CARDS: ProblemCard[] = [
+	{
+		id: "navigation",
+		title: "Складна навігація",
+		text: "У великих корпусах паперові схеми й таблички не завжди допомагають швидко знайти потрібне місце.",
+		kind: "problem",
+	},
+	{
+		id: "time",
+		title: "Пошук забирає час",
+		text: "Поки шукають потрібну аудиторію, першокурсники й гості нервують і можуть прийти на заняття пізніше, ніж планували.",
+		kind: "problem",
+	},
+	{
+		id: "map",
+		title: "Цифровий маршрут у смартфоні",
+		text: "Інтерактивна мапа миттєво визначає точку входу та прокладає зрозумілий покроковий шлях до потрібного кабінету.",
+		kind: "solution",
+	},
+];
+
 export type Feature = { title: string; text: string };
 
 export const FEATURES: Feature[] = [

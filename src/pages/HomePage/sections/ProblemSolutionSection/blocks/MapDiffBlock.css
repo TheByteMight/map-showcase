@@ -1,11 +1,11 @@
 @reference "../../../../../routes/layout.css";
 
 .map-diff-figure {
-	@apply flex flex-col gap-3;
+	@apply flex w-full flex-col gap-2.5;
 }
 
 .map-diff-container {
-	@apply diff aspect-1104/448 rounded-2xl border border-base-300 bg-white;
+	@apply diff aspect-1104/448 w-full rounded-2xl border border-base-300 bg-white shadow-xs;
 }
 
 .map-diff-item-digital {
@@ -22,4 +22,20 @@
 
 .map-diff-caption {
 	@apply flex justify-between gap-2 font-mono text-xs text-base-content/60;
+}
+
+.map-diff-label {
+	@apply inline-flex items-center gap-1.5;
+}
+
+.map-diff-label-digital {
+	@apply text-primary font-medium;
+}
+
+.map-diff-label-paper {
+	@apply text-base-content/60;
+}
+
+.map-diff-label-icon {
+	@apply size-3.5 shrink-0;
 }
