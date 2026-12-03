@@ -16,9 +16,9 @@ Landing page ("візитівка") for the open-source Campus Map project (Byte
 
 ## Typography (strict)
 
-Favicon: `static/favicon.png` (the "M" mark cropped from `logo.webp`).
+Favicon: `static/favicon.png` (circular white-background "M" mark icon).
 
-Tech logos: `src/lib/assets/tech/*.webp` (converted via ffmpeg, 256px; `logo.webp` is the ByteMight logo). Monogram fallback if `logo` is absent.
+Tech logos: `src/lib/assets/tech/*.webp` (converted via ffmpeg, 256px; `logo.webp` is the ByteMight logo, `camap-logo.webp` is the Campus Map app logo used in Hero). Monogram fallback if `logo` is absent.
 
 Fonts load from Google Fonts (Cyrillic subset) in `src/app.html`. Tokens are defined in `@theme` in `layout.css`:
 
@@ -77,4 +77,4 @@ Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections
 Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette).
 
 ## Contact
-`ContactSection` (before Footer, no min-height): dark centered CTA banner (`rounded-2xl bg-[#09090B]`, white text). `CircuitDecorationBlock` (side left/right: circuit/graph SVG, white + `#2563EB` strokes, low opacity, mask-fade towards center, near-invisible on mobile) + `CtaContentBlock` (2-line title, subtitle, white pill `mailto:` button, mono e-mail with copy icon → "Скопійовано" for 2s). No form/backend. E-mail: `TEAMLEAD_EMAIL` in `config.ts`.
+`ContactSection` (before Footer, no min-height): dark centered CTA banner (`rounded-2xl bg-[#09090B]`, white text). `CircuitDecorationBlock` (side left/right: circuit/graph SVG, white + `#2563EB` strokes, low opacity, mask-fade towards center, near-invisible on mobile) + `CtaContentBlock` (2-line title, subtitle, white `rounded-xl` `mailto:` button, mono e-mail with copy icon → "Скопійовано" for 2s). No form/backend. E-mail: `TEAMLEAD_EMAIL` in `config.ts`.
