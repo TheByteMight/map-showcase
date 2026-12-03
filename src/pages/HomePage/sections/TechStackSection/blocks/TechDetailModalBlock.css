@@ -1,11 +1,11 @@
 @reference "../../../../../routes/layout.css";
 
 .tech-modal {
-	@apply modal modal-bottom sm:modal-middle;
+	@apply app-modal;
 }
 
 .tech-modal-box {
-	@apply modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none;
+	@apply app-modal-box;
 }
 
 .tech-modal-badge {

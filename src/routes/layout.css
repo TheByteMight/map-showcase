@@ -100,3 +100,43 @@
 		transition: none;
 	}
 }
+
+/* Shared responsive dialog modal (bottom sheet on mobile, centered on sm+).
+   Targets > :first-child because semantic *-modal-box classes don't carry daisyUI's .modal-box class in the DOM. */
+@utility app-modal {
+	@apply modal modal-bottom sm:modal-middle;
+
+	& > :first-child {
+		height: auto;
+		width: 100%;
+		max-width: none;
+		max-height: calc(100vh - 5em);
+		translate: 0 100%;
+		scale: 1;
+		--modal-tl: var(--radius-box);
+		--modal-tr: var(--radius-box);
+		--modal-bl: 0;
+		--modal-br: 0;
+	}
+
+	@media (min-width: 40rem) {
+		& > :first-child {
+			width: calc(11 / 12 * 100%);
+			max-width: 32rem;
+			translate: 0 2%;
+			scale: 98%;
+			--modal-bl: var(--radius-box);
+			--modal-br: var(--radius-box);
+		}
+	}
+
+	&[open] > :first-child {
+		translate: 0 0;
+		scale: 1;
+		opacity: 1;
+	}
+}
+
+@utility app-modal-box {
+	@apply modal-box rounded-xl border border-base-300 transition-all duration-200 ease-out motion-reduce:transition-none;
+}
