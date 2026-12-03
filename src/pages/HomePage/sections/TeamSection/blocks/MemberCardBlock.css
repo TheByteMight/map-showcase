@@ -1,7 +1,19 @@
 @reference "../../../../../routes/layout.css";
 
+.member-card-3d {
+	@apply hover-3d h-full w-full;
+}
+
 .member-card {
-	@apply card h-full rounded-2xl border border-transparent bg-base-200 transition-colors duration-200 hover:border-base-content/30 motion-reduce:transition-none;
+	@apply card h-full rounded-2xl border border-transparent bg-base-200;
+}
+
+.member-card-3d:hover .member-card {
+	@apply border-base-content/30;
+}
+
+.member-card-3d:hover .member-handle {
+	@apply underline;
 }
 
 .member-card-body {

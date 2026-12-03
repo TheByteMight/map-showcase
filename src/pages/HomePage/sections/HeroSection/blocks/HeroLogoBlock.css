@@ -1,7 +1,11 @@
 @reference "../../../../../routes/layout.css";
 
+.hero-logo-3d {
+	@apply hover-3d w-full max-w-md lg:max-w-none;
+}
+
 .hero-logo-box {
-	@apply relative flex aspect-square w-full max-w-md items-center justify-center overflow-hidden rounded-2xl border border-base-300 bg-base-200 bg-grid p-6 lg:max-w-none;
+	@apply relative flex aspect-square w-full items-center justify-center overflow-hidden rounded-2xl border border-base-300 bg-base-200 bg-grid p-6;
 }
 
 .hero-logo-corner {
