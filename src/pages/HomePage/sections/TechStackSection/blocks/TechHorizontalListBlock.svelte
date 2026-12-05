@@ -1,4 +1,5 @@
 <script lang="ts">
+	import ArrowUpRightIcon from '#lib/icons/ArrowUpRightIcon.svelte';
 	import './TechHorizontalListBlock.css';
 	import { reveal } from '#lib/actions/reveal.js';
 	import type { Tech } from '#lib/content.js';
@@ -21,18 +22,7 @@
 				aria-label={`${tech.name}: детальніше`}
 			>
 				<!-- click affordance -->
-				<svg
-					class="tech-btn-hint"
-					viewBox="0 0 24 24"
-					fill="none"
-					stroke="currentColor"
-					stroke-width="2"
-					stroke-linecap="round"
-					stroke-linejoin="round"
-					aria-hidden="true"
-				>
-					<path d="M7 17 17 7M8 7h9v9" />
-				</svg>
+				<ArrowUpRightIcon class="tech-btn-hint" />
 				{#if tech.logo}
 					<img
 						src={tech.logo}

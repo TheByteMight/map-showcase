@@ -65,7 +65,8 @@ Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.
 - `.env.example` — template of `PUBLIC_*` deploy variables (`PUBLIC_REPO_URL`, `PUBLIC_ANALOG_URL`, `PUBLIC_TEAMLEAD_EMAIL`, `PUBLIC_TEAM_MEMBERS` as comma-separated `github_handle:Role` pairs, optional `PUBLIC_PROJECT_NAME`, `PUBLIC_TEAM_NAME`, `PUBLIC_SITE_URL`), exposed via `vite.config.ts` (`envPrefix: ["VITE_", "PUBLIC_"]`) and read in `src/lib/config.ts` with local fallbacks.
 - `src/lib/content.ts` — nav links, features, tech stack (+ modal texts), architecture nodes. All Ukrainian placeholder copy.
 - `src/lib/assets/plan-paper.webp` (real paper floor plan) and `src/lib/assets/plan-digital.svg` (digital counterpart with route, same 1104×448 layout) — used by `MapDiffBlock`; replace with real screenshots later.
-- Shared: `src/lib/components/GithubIcon.svelte`, `src/lib/components/CircuitAccent.svelte` (subtle logo-inspired corner circuit SVG used across light sections).
+- Icons: all inline SVG icons live in `src/lib/icons/*Icon.svelte` (Svelte components on top of the base `Icon.svelte`: 24×24 viewBox, `stroke`/`filled` modes, `class` prop, default `size-5`). Never inline `<svg>` icons in blocks — add a new `<Name>Icon.svelte` and import via `#lib/icons/...`. Large illustrations/diagrams (`CloudflareDiagramBlock`, `MapDiffBlock`, `CircuitDecorationBlock`, `CircuitAccent`) are not icons and stay in place. Static brand logos stay as files in `assets/`.
+- Shared: `src/lib/components/CircuitAccent.svelte` (subtle logo-inspired corner circuit SVG used across light sections).
 
 ## Animations & Motion
 - Universal scroll-reveal: `src/lib/actions/reveal.ts` (`use:reveal={{ delay }}`) + `.reveal-on-scroll` in `layout.css` (`IntersectionObserver`, `threshold: 0.15`, `once: true`, `opacity-0 translate-y-4` → `opacity-100 translate-y-0`, `500ms ease-out`). Never applied to `HeaderSection` or `HeroSection`.

@@ -1,5 +1,5 @@
 @reference "../../routes/layout.css";
 
-.github-icon-default {
+.icon-default {
 	@apply size-5;
 }

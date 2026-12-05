@@ -1,7 +1,7 @@
 <script lang="ts">
 	import './HeaderSection.css';
 	import logo from '#lib/assets/logo.webp';
-	import GithubIcon from '#lib/components/GithubIcon.svelte';
+	import GithubIcon from '#lib/icons/GithubIcon.svelte';
 	import { PROJECT_NAME, REPO_URL, TEAM_NAME } from '#lib/config.js';
 	import NavMenuBlock from './blocks/NavMenuBlock.svelte';
 </script>

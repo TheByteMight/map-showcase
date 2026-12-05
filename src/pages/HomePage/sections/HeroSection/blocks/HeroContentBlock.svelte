@@ -1,6 +1,6 @@
 <script lang="ts">
 	import './HeroContentBlock.css';
-	import GithubIcon from '#lib/components/GithubIcon.svelte';
+	import GithubIcon from '#lib/icons/GithubIcon.svelte';
 	import { LICENSE_NAME, REPO_URL } from '#lib/config.js';
 </script>
 

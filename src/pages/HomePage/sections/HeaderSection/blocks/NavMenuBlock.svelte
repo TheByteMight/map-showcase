@@ -1,4 +1,5 @@
 <script lang="ts">
+	import MenuIcon from '#lib/icons/MenuIcon.svelte';
 	import './NavMenuBlock.css';
 	import { NAV_LINKS } from '#lib/content.js';
 
@@ -14,17 +15,7 @@
 {:else}
 	<div class="nav-dropdown">
 		<button type="button" class="nav-dropdown-btn" aria-label="Відкрити меню">
-			<svg
-				class="nav-dropdown-icon"
-				viewBox="0 0 24 24"
-				fill="none"
-				stroke="currentColor"
-				stroke-width="2"
-				stroke-linecap="round"
-				aria-hidden="true"
-			>
-				<path d="M4 6h16M4 12h16M4 18h16" />
-			</svg>
+			<MenuIcon class="nav-dropdown-icon" />
 		</button>
 		<ul class="nav-dropdown-menu dropdown-content">
 			{#each NAV_LINKS as link (link.id)}

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import ArrowUpRightIcon from '#lib/icons/ArrowUpRightIcon.svelte';
 	import './ArchNodeCardBlock.css';
 	import type { ArchNode } from '#lib/content.js';
 	import ArchNodeIconBlock from './ArchNodeIconBlock.svelte';
@@ -22,18 +23,7 @@
 			<ArchNodeIconBlock kind={node.id} class="arch-node-icon" />
 		</span>
 		<!-- Click affordance -->
-		<svg
-			class="arch-node-hint"
-			viewBox="0 0 24 24"
-			fill="none"
-			stroke="currentColor"
-			stroke-width="2"
-			stroke-linecap="round"
-			stroke-linejoin="round"
-			aria-hidden="true"
-		>
-			<path d="M7 17 17 7M8 7h9v9" />
-		</svg>
+		<ArrowUpRightIcon class="arch-node-hint" />
 	</div>
 
 	<span class="arch-node-title">{node.title}</span>

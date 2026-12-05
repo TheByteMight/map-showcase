@@ -1,4 +1,5 @@
 <script lang="ts">
+	import CopyIcon from '#lib/icons/CopyIcon.svelte';
 	import './CtaContentBlock.css';
 	import { TEAMLEAD_EMAIL } from '#lib/config.js';
 
@@ -38,10 +39,7 @@
 		aria-label="Скопіювати email"
 	>
 		<span>{TEAMLEAD_EMAIL}</span>
-		<svg class="cta-copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-			<rect x="9" y="9" width="11" height="11" rx="2" />
-			<path d="M5 15V6a2 2 0 0 1 2-2h9" />
-		</svg>
+		<CopyIcon class="cta-copy-icon" />
 		<span aria-live="polite" class="cta-copy-status">{copied ? 'Скопійовано' : ''}</span>
 	</button>
 </div>
