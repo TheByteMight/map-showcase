@@ -3,6 +3,7 @@
  * (see .env.example) with safe fallback defaults for local development.
  */
 export const PROJECT_NAME = import.meta.env.PUBLIC_PROJECT_NAME || "Campus Map";
+export const CLARITY_ID = import.meta.env.PUBLIC_CLARITY_ID || "";
 export const TEAM_NAME = import.meta.env.PUBLIC_TEAM_NAME || "ByteMight";
 export const LICENSE_NAME = "MIT License";
 

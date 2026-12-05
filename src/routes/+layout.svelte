@@ -1,8 +1,12 @@
 <script lang="ts">
 import type { LayoutProps } from "./$types";
 import "./layout.css";
+import { onMount } from "svelte";
+import { initClarity } from "#lib/analytics/clarity.js";
 
 let { children }: LayoutProps = $props();
+
+onMount(initClarity);
 </script>
 
 <svelte:head>
