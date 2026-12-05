@@ -75,7 +75,7 @@ Import aliases: `#lib/*` → `src/lib/*` (use `.js` extension for TS modules, e.
 
 ## Section heights
 Hero: `min-h-[calc(100svh-4rem)]` (viewport minus sticky header). Large sections (ProblemSolution, Architecture): `min-h-svh`. Compact sections (HowItWorks, TechStack, Team): `min-h-[50svh]`. All use `flex flex-col justify-center` with a `w-full` container; `min-h` (not fixed) so content never clips on mobile.
-Team cards: borderless `bg-base-200`, round mocked avatars (person silhouette).
+Team cards: borderless `bg-base-200`, round avatars loaded from `https://github.com/<handle>.png` (`<img>` in `MemberCardBlock`); on load error falls back to the person silhouette.
 
 ## Contact
 `ContactSection` (before Footer, no min-height): dark centered CTA banner (`rounded-2xl bg-[#09090B]`, white text). `CircuitDecorationBlock` (side left/right: circuit/graph SVG, white + `#2563EB` strokes, low opacity, mask-fade towards center, near-invisible on mobile) + `CtaContentBlock` (2-line title, subtitle, white `rounded-xl` `mailto:` button, mono e-mail with copy icon → "Скопійовано" for 2s). No form/backend. E-mail: `TEAMLEAD_EMAIL` in `config.ts`.

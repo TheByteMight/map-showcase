@@ -28,6 +28,10 @@
 	@apply w-20 rounded-full bg-neutral text-neutral-content;
 }
 
+.member-avatar-img {
+	@apply size-full rounded-full object-cover;
+}
+
 .member-avatar-icon {
 	@apply size-10;
 }

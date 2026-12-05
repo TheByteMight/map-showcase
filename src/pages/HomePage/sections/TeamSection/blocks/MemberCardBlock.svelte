@@ -1,8 +1,10 @@
 <script lang="ts">
+	import PersonIcon from '#lib/icons/PersonIcon.svelte';
 	import './MemberCardBlock.css';
 	import type { Member } from '#lib/config.js';
 
 	let { member }: { member: Member } = $props();
+	let failed = $state(false);
 </script>
 
 <a
@@ -13,13 +15,20 @@
 >
 	<article class="member-card">
 		<div class="member-card-body">
-			<!-- Mocked round avatar: replace with a real photo when available. -->
+			<!-- GitHub avatar by default; falls back to the mocked silhouette on load error. -->
 			<div class="member-avatar">
 				<div class="member-avatar-circle">
-					<svg class="member-avatar-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-						<circle cx="12" cy="8" r="4" />
-						<path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8H4Z" />
-					</svg>
+					{#if failed}
+						<PersonIcon class="member-avatar-icon" />
+					{:else}
+						<img
+							class="member-avatar-img"
+							src={`https://github.com/${member.handle}.png`}
+							alt={member.handle}
+							loading="lazy"
+							onerror={() => (failed = true)}
+						/>
+					{/if}
 				</div>
 			</div>
 			<span class="member-handle">@{member.handle}</span>
