@@ -1,16 +1,16 @@
 @reference "../../../../../routes/layout.css";
 
-/* Desktop grid */
+/* Desktop grid: Frontend | branch | Backend/AI | conn | DB | conn | Sync/Source */
 .cf-diagram-desktop {
-	@apply hidden lg:grid lg:grid-cols-[minmax(0,1fr)_36px_minmax(0,2.3fr)] lg:gap-y-6;
+	@apply hidden lg:grid lg:grid-cols-[minmax(0,1fr)_28px_minmax(0,1fr)_36px_minmax(0,0.85fr)_36px_minmax(0,1.05fr)];
 }
 
 .cf-reveal-item {
 	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none;
 }
 
-.cf-desktop-col1 {
-	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none row-span-2 flex items-center self-center;
+.cf-desktop-frontend {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none col-start-1 row-start-1 row-span-3 flex items-center self-center;
 }
 
 .cf-node-wrapper {
@@ -18,11 +18,52 @@
 }
 
 .cf-desktop-stub {
-	@apply relative h-0.5 w-6 shrink-0 bg-primary/50;
+	@apply relative h-0.5 w-5 shrink-0 bg-primary/50;
 }
 
-.cf-desktop-stub-short {
-	@apply relative h-0.5 w-5 shrink-0 bg-primary/50;
+/* Desktop grid placements */
+.cf-desktop-branch-top {
+	@apply relative col-start-2 row-start-1;
+}
+
+.cf-desktop-branch-mid {
+	@apply relative col-start-2 row-start-2 h-10;
+}
+
+.cf-desktop-branch-bottom {
+	@apply relative col-start-2 row-start-3;
+}
+
+.cf-desktop-core-api {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none col-start-3 row-start-1 flex;
+}
+
+.cf-desktop-ai-worker {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none col-start-3 row-start-3 flex;
+}
+
+.cf-desktop-conn-api-db {
+	@apply relative col-start-4 row-start-1;
+}
+
+.cf-desktop-storage {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none col-start-5 row-start-1 flex flex-col justify-center gap-2.5 rounded-xl border border-base-300 bg-base-100/90 p-4;
+}
+
+.cf-desktop-conn-sync-db {
+	@apply relative col-start-6 row-start-1;
+}
+
+.cf-desktop-sync-worker {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none col-start-7 row-start-1 flex;
+}
+
+.cf-desktop-conn-source-sync {
+	@apply col-start-7 row-start-2 flex h-10 flex-col items-center;
+}
+
+.cf-desktop-uni-source {
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none col-start-7 row-start-3 flex;
 }
 
 /* Pulsing dots */
@@ -47,20 +88,16 @@
 	@apply relative;
 }
 
-.cf-conn-v-down-6 {
-	@apply absolute top-1/2 -bottom-6 left-0 w-0.5 bg-primary/50;
+.cf-conn-v-half-down {
+	@apply absolute top-[calc(50%-1px)] bottom-0 left-0 w-0.5 bg-primary/50;
 }
 
-.cf-conn-v-down-2 {
-	@apply absolute top-1/2 -bottom-2 left-0 w-0.5 bg-primary/50;
+.cf-conn-v-full {
+	@apply absolute inset-y-0 left-0 w-0.5 bg-primary/50;
 }
 
-.cf-conn-v-up-2-dashed {
-	@apply absolute -top-2 bottom-1/2 left-0 w-0.5 border-l-2 border-dashed border-zinc-400;
-}
-
-.cf-conn-v-up-0 {
-	@apply absolute top-0 bottom-1/2 left-0 w-0.5 bg-primary/50;
+.cf-conn-v-half-up {
+	@apply absolute top-0 bottom-[calc(50%-1px)] left-0 w-0.5 bg-primary/50;
 }
 
 .cf-conn-h-row {
@@ -71,46 +108,46 @@
 	@apply relative h-0.5 flex-1 bg-primary/50;
 }
 
-.cf-conn-line-dashed {
-	@apply relative h-0 flex-1 border-t-2 border-dashed border-zinc-400;
+.cf-conn-v-line {
+	@apply relative w-0.5 flex-1 bg-primary/50;
+}
+
+.cf-conn-v-line-dashed {
+	@apply relative w-0.5 flex-1;
+}
+
+.cf-conn-v-line-dashed::before {
+	content: "";
+	@apply absolute inset-y-0 left-0 border-l-2 border-dashed border-zinc-400;
 }
 
 .cf-arrow-primary {
 	@apply -ml-1 size-3 shrink-0 text-primary;
 }
 
-.cf-arrow-zinc {
-	@apply -ml-1 size-3 shrink-0 text-zinc-500;
+.cf-arrow-primary-left {
+	@apply -mr-1 size-3 shrink-0 text-primary;
 }
 
-/* Right subgrid */
-.cf-desktop-subgrid {
-	@apply grid grid-cols-[minmax(0,1fr)_36px_minmax(0,1.05fr)] gap-y-4;
+.cf-arrow-primary-up {
+	@apply -mb-1 size-3 shrink-0 text-primary;
 }
 
-.cf-desktop-subgrid-row2 {
-	@apply grid grid-cols-[minmax(0,1fr)_36px_minmax(0,1.05fr)];
+.cf-arrow-primary-down {
+	@apply -mt-1 size-3 shrink-0 text-primary;
 }
 
-.cf-desktop-core-api {
-	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none row-span-2 flex items-center self-center;
+.cf-arrow-zinc-up {
+	@apply -mb-1 size-3 shrink-0 text-zinc-500;
 }
 
-.cf-desktop-ai-worker {
-	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none pr-5;
-}
-
-/* Storage card */
-.cf-storage-card {
-	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none flex flex-col justify-center rounded-xl border border-base-300 bg-base-100/90 p-3.5;
-}
-
-.cf-storage-header {
+/* Storage card content */
+.cf-storage-icons {
 	@apply flex items-center gap-2;
 }
 
 .cf-storage-icon-box {
-	@apply grid size-7 shrink-0 place-items-center rounded-lg bg-base-200 text-base-content;
+	@apply grid size-8 shrink-0 place-items-center rounded-lg bg-base-200 text-base-content;
 }
 
 .cf-storage-icon-svg {
@@ -118,11 +155,11 @@
 }
 
 .cf-storage-title {
-	@apply font-display text-sm font-bold;
+	@apply font-display text-sm leading-snug font-bold sm:text-base;
 }
 
 .cf-storage-badges {
-	@apply mt-2.5 flex flex-wrap gap-1.5;
+	@apply flex flex-wrap gap-1.5;
 }
 
 .cf-storage-badge {
@@ -138,34 +175,30 @@
 	@apply ml-5 h-6 w-0.5 bg-primary/50;
 }
 
-.cf-mobile-stem-primary-sm {
-	@apply ml-5 h-4 w-0.5 bg-primary/40;
-}
-
 .cf-mobile-branches {
-	@apply ml-5 flex flex-col gap-5 border-l-2 border-primary/50 pl-5;
+	@apply ml-5 flex flex-col gap-5 pl-5;
 }
 
-.cf-mobile-subbranches {
-	@apply ml-5 flex flex-col gap-3 border-l-2 border-dashed border-zinc-400 pl-5;
+.cf-mobile-trunk-full {
+	@apply absolute top-0 -bottom-5 -left-5 w-0.5 bg-primary/50;
+}
+
+.cf-mobile-trunk-end {
+	@apply absolute top-0 -left-5 h-[calc(2rem+1px)] w-0.5 bg-primary/50;
 }
 
 .cf-mobile-tap-box {
 	@apply absolute top-8 -left-5 flex w-5 -translate-y-1/2 items-center;
 }
 
-.cf-mobile-tap-box-center {
-	@apply absolute top-1/2 -left-5 flex w-5 -translate-y-1/2 items-center;
-}
-
 .cf-mobile-arrow-primary {
 	@apply -ml-1 size-2.5 shrink-0 text-primary;
 }
 
-.cf-mobile-arrow-zinc {
-	@apply -ml-1 size-2.5 shrink-0 text-zinc-500;
+.cf-mobile-v-conn {
+	@apply flex h-9 flex-col items-center;
 }
 
 .cf-mobile-storage-card {
-	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none rounded-xl border border-base-300 bg-base-100/90 p-3.5;
+	@apply reveal-on-scroll motion-reduce:transform-none motion-reduce:transition-none flex flex-col gap-2.5 rounded-xl border border-base-300 bg-base-100/90 p-4;
 }

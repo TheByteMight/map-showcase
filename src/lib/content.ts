@@ -130,6 +130,7 @@ export const TECH_STACK: Tech[] = [
 export type ArchNodeId =
 	| "frontend"
 	| "core-api"
+	| "sync-worker"
 	| "ai-worker"
 	| "university-source";
 
@@ -155,12 +156,21 @@ export const ARCH_NODES: Record<ArchNodeId, ArchNode> = {
 	},
 	"core-api": {
 		id: "core-api",
-		title: "Core Data & Sync API",
+		title: "Core Data API",
 		platform: "Cloudflare Workers",
 		modalPlatform: "Cloudflare Workers",
 		description:
-			"Основний бекенд-воркер, що виступає прослойкою доступу до даних: виконує швидкі вибірки (SELECT) геометрії мап, графів та інформації про аудиторії з бази Cloudflare D1 і сховища R2, а також відповідає за періодичну синхронізацію даних із зовнішнім джерелом закладу освіти.",
-		tags: ["Cloudflare Workers", "D1 SQL", "R2 Storage", "Data Sync"],
+			"Основний бекенд-воркер, що виступає прослойкою доступу до даних: виконує швидкі вибірки (SELECT) геометрії мап, графів та інформації про аудиторії з бази Cloudflare D1 і сховища R2.",
+		tags: ["Cloudflare Workers", "D1 SQL", "R2 Storage", "Backend API"],
+	},
+	"sync-worker": {
+		id: "sync-worker",
+		title: "Data Sync Worker",
+		platform: "Cloudflare Workers",
+		modalPlatform: "Cloudflare Workers • Cron Triggers",
+		description:
+			"Окремий фоновий воркер, який відповідає за періодичну синхронізацію даних із зовнішнім джерелом закладу освіти та оновлює базу Cloudflare D1 і сховище R2.",
+		tags: ["Cloudflare Workers", "Cron Triggers", "D1 SQL", "Data Sync"],
 	},
 	"ai-worker": {
 		id: "ai-worker",

@@ -5,6 +5,7 @@
 	import DatabaseIcon from '#lib/icons/DatabaseIcon.svelte';
 	import ServerIcon from '#lib/icons/ServerIcon.svelte';
 	import SparklesIcon from '#lib/icons/SparklesIcon.svelte';
+	import SyncIcon from '#lib/icons/SyncIcon.svelte';
 	import UnknownSourceIcon from '#lib/icons/UnknownSourceIcon.svelte';
 	import type { ArchNodeId } from '#lib/content.js';
 
@@ -17,6 +18,8 @@
 	<BrowserIcon class={className} />
 {:else if kind === 'core-api'}
 	<ServerIcon class={className} />
+{:else if kind === 'sync-worker'}
+	<SyncIcon class={className} />
 {:else if kind === 'ai-worker'}
 	<SparklesIcon class={className} />
 {:else if kind === 'university-source'}
