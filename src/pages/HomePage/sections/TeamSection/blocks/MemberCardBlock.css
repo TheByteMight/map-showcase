@@ -25,7 +25,11 @@
 }
 
 .member-avatar-circle {
-	@apply w-20 rounded-full bg-neutral text-neutral-content;
+	@apply w-20 rounded-full;
+}
+
+.member-avatar-circle-fallback {
+	@apply bg-neutral text-neutral-content;
 }
 
 .member-avatar-img {

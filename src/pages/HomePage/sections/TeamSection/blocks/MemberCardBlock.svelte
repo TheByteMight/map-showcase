@@ -17,7 +17,7 @@
 		<div class="member-card-body">
 			<!-- GitHub avatar by default; falls back to the mocked silhouette on load error. -->
 			<div class="member-avatar">
-				<div class="member-avatar-circle">
+				<div class="member-avatar-circle {failed ? 'member-avatar-circle-fallback' : ''}">
 					{#if failed}
 						<PersonIcon class="member-avatar-icon" />
 					{:else}
